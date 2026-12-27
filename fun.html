@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="data:," />
-    <title>Tucson Drug Club — Fun Version</title>
+    <title>Tucson Drug Club - Fun Version</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,600&family=Gaegu:wght@400;700&display=swap" rel="stylesheet" />
@@ -15,39 +15,39 @@
 
       :root {
         color-scheme: light dark;
-        --bg: #fff5f8;
-        --bg-2: #ffe4ef;
-        --ink: #44263f;
-        --ink-2: #7a556e;
-        --line: #f0bfd4;
+        --bg: #effaf8;
+        --bg-2: #d9f2ec;
+        --ink: #173a3d;
+        --ink-2: #4d6f6e;
+        --line: #a9dcd2;
         --panel: #ffffff;
-        --accent: #d6336c;
-        --accent-soft: #ff8fab;
+        --accent: #0e7c86;
+        --accent-soft: #35c4b5;
         --accent-ink: #ffffff;
         --teal: #0b7a70;
         --gold: #b45309;
-        --shadow: 0 16px 34px rgba(214, 51, 108, .16);
-        --hero-ink: #44263f;
-        --hero-ink-2: #7a4468;
-        --dot: rgba(231, 84, 128, .14);
+        --shadow: 0 16px 34px rgba(14, 124, 134, .16);
+        --hero-ink: #173a3d;
+        --hero-ink-2: #3d6668;
+        --dot: rgba(245, 158, 11, .14);
       }
       @media (prefers-color-scheme: dark) {
         :root {
-          --bg: #261424;
-          --bg-2: #3a1f36;
-          --ink: #ffeef6;
-          --ink-2: #d8aec6;
-          --line: #5c3752;
-          --panel: #33202f;
-          --accent: #ff8fab;
-          --accent-soft: #ff8fab;
-          --accent-ink: #3d1030;
+          --bg: #0d2329;
+          --bg-2: #14333b;
+          --ink: #e8f8f6;
+          --ink-2: #a8c8c4;
+          --line: #2a5258;
+          --panel: #16333a;
+          --accent: #35c4b5;
+          --accent-soft: #35c4b5;
+          --accent-ink: #062a2e;
           --teal: #5eead4;
           --gold: #fbbf24;
           --shadow: 0 16px 34px rgba(0, 0, 0, .45);
-          --hero-ink: #ffeef6;
-          --hero-ink-2: #e5bcd4;
-          --dot: rgba(255, 143, 171, .13);
+          --hero-ink: #e8f8f6;
+          --hero-ink-2: #bfe3de;
+          --dot: rgba(53, 196, 181, .13);
         }
       }
 
@@ -69,7 +69,7 @@
       h1, h2, h3 { font-family: "Fredoka", "Nunito", sans-serif; font-weight: 600; line-height: 1.08; margin: 0; letter-spacing: .01em; }
       a { color: var(--teal); font-weight: 800; }
       button { font: inherit; cursor: pointer; }
-      ::selection { background: #ffb3cd; color: #44263f; }
+      ::selection { background: #8fd8f2; color: #173a3d; }
       :focus-visible { outline: 3px dashed var(--accent); outline-offset: 3px; border-radius: 10px; }
       .wrap { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
 
@@ -79,22 +79,22 @@
         background:
           radial-gradient(560px 320px at 92% -6%, rgba(255, 209, 102, .55), transparent 62%),
           radial-gradient(520px 340px at -6% 108%, rgba(159, 232, 207, .65), transparent 60%),
-          linear-gradient(135deg, #ffd6e8 0%, #f3e2ff 52%, #d9f7ec 100%);
+          linear-gradient(135deg, #bfeef2 0%, #f3e2ff 52%, #d9f7ec 100%);
         color: var(--hero-ink);
         overflow: hidden;
-        border-bottom: 3px dashed rgba(214, 51, 108, .45);
+        border-bottom: 3px dashed rgba(14, 124, 134, .45);
       }
       @media (prefers-color-scheme: dark) {
         .hero {
           background:
             radial-gradient(560px 320px at 92% -6%, rgba(255, 209, 102, .22), transparent 62%),
             radial-gradient(520px 340px at -6% 108%, rgba(45, 212, 191, .2), transparent 60%),
-            linear-gradient(135deg, #4a2342 0%, #3d2350 52%, #1e3d38 100%);
+            linear-gradient(135deg, #123c44 0%, #1e3a5f 52%, #1e3d38 100%);
         }
       }
       .floaty {
         position: absolute; z-index: 1; pointer-events: none;
-        color: rgba(214, 51, 108, .5); line-height: 1;
+        color: rgba(14, 124, 134, .5); line-height: 1;
         animation: bob 3.6s ease-in-out infinite alternate;
       }
       @keyframes bob { from { transform: translateY(-5px) rotate(-6deg); } to { transform: translateY(7px) rotate(7deg); } }
@@ -111,19 +111,19 @@
       .pill {
         display: inline-flex; align-items: center; gap: 8px;
         font-size: 13px; font-weight: 900; letter-spacing: .02em;
-        background: #fff; color: #a4133c;
-        border: 2px dashed #ff8fab; border-radius: 999px;
+        background: #fff; color: #0b5e63;
+        border: 2px dashed #35c4b5; border-radius: 999px;
         padding: 6px 14px; transform: rotate(-2deg);
-        box-shadow: 0 4px 0 rgba(214, 51, 108, .25);
+        box-shadow: 0 4px 0 rgba(14, 124, 134, .25);
       }
-      .pill .dot { width: 9px; height: 9px; border-radius: 50%; background: #ff5d8f; }
+      .pill .dot { width: 9px; height: 9px; border-radius: 50%; background: #0f766e; }
       .hero h1 { font-size: clamp(34px, 4.6vw, 54px); font-weight: 700; margin: 12px 0 2px; }
       .hero h1 .sun {
-        color: #d6336c;
+        color: #0e7c86;
         text-shadow: 3px 3px 0 #fff, -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff;
       }
       @media (prefers-color-scheme: dark) {
-        .hero h1 .sun { color: #ff8fab; text-shadow: 3px 3px 0 rgba(0,0,0,.35); }
+        .hero h1 .sun { color: #35c4b5; text-shadow: 3px 3px 0 rgba(0,0,0,.35); }
       }
       .cute-badge {
         display: inline-block; font-family: "Gaegu", cursive; font-weight: 700; font-size: 17px;
@@ -138,52 +138,52 @@
         display: inline-flex; align-items: center; gap: 9px;
         border-radius: 999px; border: 3px solid #fff;
         padding: 9px 19px; font-weight: 900; font-size: 15px;
-        text-decoration: none; box-shadow: 0 5px 0 rgba(68, 38, 63, .22);
+        text-decoration: none; box-shadow: 0 5px 0 rgba(23, 58, 61, .22);
         transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
       }
-      .btn:hover { transform: translateY(-2px) rotate(-.6deg); box-shadow: 0 7px 0 rgba(68, 38, 63, .22); }
-      .btn:active { transform: translateY(2px) scale(.98); box-shadow: 0 2px 0 rgba(68, 38, 63, .22); }
-      .btn-primary { background: #ff5d8f; color: #fff; }
-      .btn-primary:hover { background: #e75480; }
-      .btn-ghost { background: #fff; color: #a4133c; }
-      .btn-ghost:hover { background: #fff0f5; }
+      .btn:hover { transform: translateY(-2px) rotate(-.6deg); box-shadow: 0 7px 0 rgba(23, 58, 61, .22); }
+      .btn:active { transform: translateY(2px) scale(.98); box-shadow: 0 2px 0 rgba(23, 58, 61, .22); }
+      .btn-primary { background: #0f766e; color: #fff; }
+      .btn-primary:hover { background: #0b5e63; }
+      .btn-ghost { background: #fff; color: #0b5e63; }
+      .btn-ghost:hover { background: #e6f7f4; }
       .hero-stats { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
       .hero-stats div {
         background: rgba(255, 255, 255, .78); border: 2px solid #fff;
         border-radius: 16px; padding: 6px 13px 5px; text-align: center; min-width: 72px;
-        box-shadow: 0 4px 0 rgba(214, 51, 108, .18);
+        box-shadow: 0 4px 0 rgba(14, 124, 134, .18);
       }
       @media (prefers-color-scheme: dark) { .hero-stats div { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.3); } }
       .hero-stats div:nth-child(odd) { transform: rotate(-1.6deg); }
       .hero-stats div:nth-child(even) { transform: rotate(1.4deg); }
-      .hero-stats b { display: block; font-family: "Fredoka", sans-serif; font-size: 21px; line-height: 1; color: #d6336c; }
-      @media (prefers-color-scheme: dark) { .hero-stats b { color: #ff8fab; } }
+      .hero-stats b { display: block; font-family: "Fredoka", sans-serif; font-size: 21px; line-height: 1; color: #0e7c86; }
+      @media (prefers-color-scheme: dark) { .hero-stats b { color: #35c4b5; } }
       .hero-stats span { font-size: 12px; color: var(--hero-ink-2); font-weight: 800; }
 
       /* Fanned decorative cards */
       .fan { position: relative; height: 292px; }
       .fan-card {
         position: absolute; width: 188px; aspect-ratio: 63 / 88;
-        border-radius: 24px; padding: 13px; color: #44263f;
-        box-shadow: 0 22px 40px rgba(214, 51, 108, .28);
+        border-radius: 24px; padding: 13px; color: #173a3d;
+        box-shadow: 0 22px 40px rgba(14, 124, 134, .28);
         border: 5px solid #fff;
-        outline: 2px dashed rgba(214, 51, 108, .35); outline-offset: -11px;
+        outline: 2px dashed rgba(14, 124, 134, .35); outline-offset: -11px;
         display: flex; flex-direction: column;
         transition: transform .35s cubic-bezier(.2,.9,.3,1.4);
       }
-      .fan-card .fc-stage { font-size: 11px; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; color: #a4133c; display: flex; justify-content: space-between; }
+      .fan-card .fc-stage { font-size: 11px; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; color: #0b5e63; display: flex; justify-content: space-between; }
       .fan-card .fc-name { font-family: "Fredoka", sans-serif; font-weight: 700; font-size: 20px; line-height: 1.05; margin-top: 8px; }
       .fan-card .fc-art {
         flex: 1; display: grid; place-items: center; position: relative;
-        background: rgba(255,255,255,.72); border: 2px dashed rgba(90, 54, 83, .3);
+        background: rgba(255,255,255,.72); border: 2px dashed rgba(39, 85, 90, .3);
         border-radius: 18px; margin: 10px 0;
       }
-      .fan-card .fc-art::after { content: "♡"; position: absolute; top: 4px; right: 10px; color: #ff5d8f; font-size: 17px; }
+      .fan-card .fc-art::after { content: "✦"; position: absolute; top: 4px; right: 10px; color: #0f766e; font-size: 17px; }
       .fan-card .fc-art svg { width: 80%; height: auto; }
-      .fan-card .fc-move { font-size: 12.5px; font-weight: 900; display: flex; justify-content: space-between; border-top: 2px dashed rgba(90, 54, 83, .3); padding-top: 9px; }
-      .fan-1 { left: 0; top: 22px; transform: rotate(-11deg); background: linear-gradient(150deg, #fff3c4, #ffe08a 58%, #ffc7d9); z-index: 1; }
+      .fan-card .fc-move { font-size: 12.5px; font-weight: 900; display: flex; justify-content: space-between; border-top: 2px dashed rgba(39, 85, 90, .3); padding-top: 9px; }
+      .fan-1 { left: 0; top: 22px; transform: rotate(-11deg); background: linear-gradient(150deg, #fff3c4, #ffe08a 58%, #9fe8cf); z-index: 1; }
       .fan-2 { left: 50%; top: 0; transform: translateX(-50%) rotate(2deg); background: linear-gradient(150deg, #ffe3d3, #ffb59e 58%, #ffd166); z-index: 3; }
-      .fan-3 { right: 0; top: 24px; transform: rotate(12deg); background: linear-gradient(150deg, #f3e2ff, #d9b8ff 58%, #ffb8dd); z-index: 2; }
+      .fan-3 { right: 0; top: 24px; transform: rotate(12deg); background: linear-gradient(150deg, #f3e2ff, #d9b8ff 58%, #a8e6ff); z-index: 2; }
       .fan:hover .fan-1 { transform: rotate(-16deg) translateY(-8px); }
       .fan:hover .fan-2 { transform: translateX(-50%) rotate(0deg) translateY(-14px); }
       .fan:hover .fan-3 { transform: rotate(17deg) translateY(-8px); }
@@ -203,11 +203,11 @@
       .chip {
         border: 2.5px solid var(--line); background: var(--panel); color: var(--ink);
         border-radius: 999px; padding: 8px 17px; font-weight: 900; font-size: 14px;
-        box-shadow: 0 3px 0 rgba(214, 51, 108, .18);
+        box-shadow: 0 3px 0 rgba(14, 124, 134, .18);
         transition: transform .15s ease, background .15s ease, color .15s ease, border-color .15s ease;
       }
       .chip:hover { transform: translateY(-2px) rotate(-.8deg); border-color: var(--accent-soft); }
-      .chip[aria-pressed="true"] { background: #ff5d8f; color: #fff; border-color: #fff; box-shadow: 0 3px 0 rgba(164, 19, 60, .4); }
+      .chip[aria-pressed="true"] { background: #0f766e; color: #fff; border-color: #fff; box-shadow: 0 3px 0 rgba(11, 94, 99, .4); }
       .search {
         flex: 1 1 210px; max-width: 340px; margin-left: auto;
         border: 2.5px dashed var(--line); background: var(--panel); color: var(--ink);
@@ -219,7 +219,7 @@
         margin-top: 18px; font-size: 13.5px; font-weight: 800; color: var(--ink-2);
       }
       .progress-track { flex: 1 1 160px; max-width: 320px; height: 14px; border-radius: 99px; background: var(--panel); border: 2px solid var(--line); overflow: hidden; }
-      .progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #ff8fab, #d9b8ff, #9fe8cf); border-radius: 99px; transition: width .4s ease; }
+      .progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #35c4b5, #d9b8ff, #9fe8cf); border-radius: 99px; transition: width .4s ease; }
 
       /* ---------- Card grid ---------- */
       .grid {
@@ -238,7 +238,7 @@
         transition: transform .65s cubic-bezier(.3,.7,.3,1);
       }
       .tcard.flipped .tcard-inner { transform: rotateY(180deg); }
-      .tcard.pull .face-front { box-shadow: 0 0 0 4px #ffd166, 0 0 0 8px #ff8fab, var(--shadow); }
+      .tcard.pull .face-front { box-shadow: 0 0 0 4px #ffd166, 0 0 0 8px #35c4b5, var(--shadow); }
       .face {
         position: absolute; inset: 0; border-radius: 28px; overflow: hidden;
         backface-visibility: hidden; -webkit-backface-visibility: hidden;
@@ -246,10 +246,10 @@
         box-shadow: var(--shadow);
       }
       .face-front {
-        color: #44263f; padding: 14px 16px 12px;
+        color: #173a3d; padding: 14px 16px 12px;
         background: linear-gradient(155deg, var(--c1), var(--c2) 62%, var(--c3));
         border: 5px solid #fff;
-        outline: 2px dashed rgba(164, 19, 60, .3); outline-offset: -12px;
+        outline: 2px dashed rgba(11, 94, 99, .3); outline-offset: -12px;
         transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
         transition: box-shadow .25s ease;
         cursor: pointer;
@@ -262,45 +262,45 @@
         opacity: 0; transition: opacity .25s ease;
       }
       .tcard:hover .face-front::before, .tcard:focus-within .face-front::before { opacity: 1; }
-      .rarity-holo .face-front { box-shadow: 0 0 0 3px #ffd6ff, var(--shadow); }
+      .rarity-holo .face-front { box-shadow: 0 0 0 3px #a5f3fc, var(--shadow); }
       .rarity-legendary .face-front { box-shadow: 0 0 0 3px #ffd166, 0 18px 38px rgba(180, 83, 9, .3); }
 
       .fc-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; position: relative; z-index: 3; }
       .stage {
         font-size: 10.5px; font-weight: 900; letter-spacing: .05em; text-transform: uppercase;
-        background: rgba(255,255,255,.75); color: #a4133c;
+        background: rgba(255,255,255,.75); color: #0b5e63;
         padding: 3px 10px; border-radius: 999px;
       }
       .hp {
         font-family: "Fredoka", sans-serif; font-weight: 700; font-size: 17px; white-space: nowrap;
-        background: #fff; color: #d6336c; border-radius: 999px; padding: 2px 11px;
-        box-shadow: 0 2px 0 rgba(164, 19, 60, .25);
+        background: #fff; color: #0e7c86; border-radius: 999px; padding: 2px 11px;
+        box-shadow: 0 2px 0 rgba(11, 94, 99, .25);
       }
       .hp small { font-size: 10.5px; font-family: "Nunito", sans-serif; font-weight: 900; letter-spacing: .04em; }
       .speaker { font-family: "Fredoka", sans-serif; font-weight: 700; font-size: clamp(20px, 2vw, 23px); line-height: 1.06; margin-top: 7px; position: relative; z-index: 3; text-wrap: balance; }
-      .role { font-size: 12px; font-weight: 800; color: #6d435f; margin-top: 2px; position: relative; z-index: 3; }
+      .role { font-size: 12px; font-weight: 800; color: #466a6b; margin-top: 2px; position: relative; z-index: 3; }
       .art {
         position: relative; z-index: 1; margin-top: 9px; border-radius: 20px;
-        border: 2px dashed rgba(90, 54, 83, .32);
+        border: 2px dashed rgba(39, 85, 90, .32);
         background:
-          radial-gradient(circle, rgba(231, 84, 128, .16) 2px, transparent 2.5px) 0 0 / 18px 18px,
+          radial-gradient(circle, rgba(245, 158, 11, .16) 2px, transparent 2.5px) 0 0 / 18px 18px,
           rgba(255, 255, 255, .74);
         display: grid; place-items: center; padding: 4px 10px 20px; min-height: 66px;
       }
-      .art::after { content: "✦ ♡"; position: absolute; top: 5px; right: 11px; color: #ff5d8f; font-size: 14px; font-weight: 900; }
+      .art::after { content: "✦ ★"; position: absolute; top: 5px; right: 11px; color: #0f766e; font-size: 14px; font-weight: 900; }
       .art svg { width: 68%; max-height: 58px; height: auto; }
       .target-chip {
         position: absolute; left: 8px; bottom: 7px; z-index: 3;
         font-size: 10px; font-weight: 900; letter-spacing: .04em; text-transform: uppercase;
-        background: #fff; color: #a4133c; border: 1.5px dashed #ff8fab;
+        background: #fff; color: #0b5e63; border: 1.5px dashed #35c4b5;
         padding: 3px 9px; border-radius: 999px;
       }
       .type-line {
         display: flex; justify-content: space-between; align-items: center; gap: 8px;
         margin-top: 9px; position: relative; z-index: 3;
-        font-size: 10.5px; font-weight: 900; letter-spacing: .04em; text-transform: uppercase; color: #6d435f;
+        font-size: 10.5px; font-weight: 900; letter-spacing: .04em; text-transform: uppercase; color: #466a6b;
       }
-      .rarity-badge { background: #ff5d8f; color: #fff; padding: 3px 10px; border-radius: 999px; white-space: nowrap; box-shadow: 0 2px 0 rgba(164, 19, 60, .35); }
+      .rarity-badge { background: #0f766e; color: #fff; padding: 3px 10px; border-radius: 999px; white-space: nowrap; box-shadow: 0 2px 0 rgba(11, 94, 99, .35); }
       .rarity-legendary .rarity-badge { background: #f59e0b; box-shadow: 0 2px 0 rgba(146, 64, 14, .4); }
       .ability, .move {
         position: relative; z-index: 3; margin-top: 7px;
@@ -309,28 +309,28 @@
       .ability b, .move b { font-family: "Fredoka", sans-serif; font-weight: 600; font-size: 15.5px; }
       .ability .tag {
         font-size: 9.5px; font-weight: 900; letter-spacing: .07em;
-        background: #44263f; color: #ffd6e8; padding: 2px 8px; border-radius: 999px;
+        background: #173a3d; color: #bfeef2; padding: 2px 8px; border-radius: 999px;
         vertical-align: 2px; margin-right: 6px;
       }
-      .ability p, .move p { margin: 1px 0 0; font-size: 12px; line-height: 1.32; font-weight: 600; color: #5a3a52; }
+      .ability p, .move p { margin: 1px 0 0; font-size: 12px; line-height: 1.32; font-weight: 600; color: #33565a; }
       .move-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
-      .dmg { font-family: "Fredoka", sans-serif; font-weight: 700; font-size: 20px; color: #d6336c; }
+      .dmg { font-family: "Fredoka", sans-serif; font-weight: 700; font-size: 20px; color: #0e7c86; }
       .stats {
         position: relative; z-index: 3; margin-top: auto; padding-top: 9px;
         display: grid; grid-template-columns: 1fr 1.25fr 1fr; gap: 10px;
-        border-top: 2px dashed rgba(90, 54, 83, .32);
+        border-top: 2px dashed rgba(39, 85, 90, .32);
       }
-      .stat label { display: block; font-size: 9.5px; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; color: #6d435f; margin-bottom: 5px; }
+      .stat label { display: block; font-size: 9.5px; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; color: #466a6b; margin-bottom: 5px; }
       .pips { display: flex; gap: 3px; }
-      .pips i { width: 13px; height: 9px; border-radius: 99px; background: rgba(255,255,255,.65); border: 1px solid rgba(90,54,83,.25); }
-      .pips i.on { background: #ff5d8f; border-color: #ff5d8f; }
-      .meter { height: 9px; border-radius: 99px; background: rgba(255,255,255,.65); border: 1px solid rgba(90,54,83,.25); position: relative; }
-      .meter i { position: absolute; inset: 0 auto 0 0; border-radius: 99px; background: linear-gradient(90deg, #ff8fab, #d6336c); }
-      .meter-scale { display: flex; justify-content: space-between; font-size: 9px; font-weight: 800; color: #6d435f; margin-top: 3px; }
+      .pips i { width: 13px; height: 9px; border-radius: 99px; background: rgba(255,255,255,.65); border: 1px solid rgba(39,85,90,.25); }
+      .pips i.on { background: #0f766e; border-color: #0f766e; }
+      .meter { height: 9px; border-radius: 99px; background: rgba(255,255,255,.65); border: 1px solid rgba(39,85,90,.25); position: relative; }
+      .meter i { position: absolute; inset: 0 auto 0 0; border-radius: 99px; background: linear-gradient(90deg, #35c4b5, #0e7c86); }
+      .meter-scale { display: flex; justify-content: space-between; font-size: 9px; font-weight: 800; color: #466a6b; margin-top: 3px; }
       .card-foot {
         position: relative; z-index: 3; margin-top: 7px;
         display: flex; justify-content: space-between; gap: 8px;
-        font-size: 10px; font-weight: 800; color: #6d435f; white-space: nowrap;
+        font-size: 10px; font-weight: 800; color: #466a6b; white-space: nowrap;
       }
       .flip-hint { position: relative; z-index: 3; text-align: center; font-size: 11px; font-weight: 700; margin-top: 8px; }
 
@@ -355,7 +355,6 @@
         border-radius: 18px; padding: 11px 14px; font-size: 13.5px; font-weight: 600;
       }
       .why label { display: block; font-size: 10px; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin-bottom: 3px; }
-      .flavor { font-family: "Gaegu", cursive; font-size: 18px; font-weight: 700; color: var(--ink-2); margin-top: 12px; line-height: 1.3; }
       .poll { margin-top: 14px; border-top: 2px dashed var(--line); padding-top: 12px; }
       .poll label { display: block; font-size: 10px; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin-bottom: 5px; }
       .poll p { margin: 0 0 9px; font-weight: 800; font-size: 14px; line-height: 1.35; }
@@ -366,7 +365,7 @@
         transition: transform .15s ease, background .15s ease;
       }
       .poll-btn:hover { transform: translateY(-2px) rotate(-.6deg); border-color: var(--accent-soft); }
-      .poll-btn[aria-pressed="true"] { background: #ff5d8f; color: #fff; border-color: #fff; box-shadow: 0 3px 0 rgba(164, 19, 60, .4); }
+      .poll-btn[aria-pressed="true"] { background: #0f766e; color: #fff; border-color: #fff; box-shadow: 0 3px 0 rgba(11, 94, 99, .4); }
       .poll-note { font-size: 12.5px; font-weight: 700; color: var(--ink-2); margin-top: 8px; min-height: 1.2em; }
       .back-actions { display: flex; gap: 8px; margin-top: auto; padding-top: 14px; }
       .back-btn {
@@ -375,7 +374,7 @@
         transition: transform .15s ease;
       }
       .back-btn:hover { transform: translateY(-2px); }
-      .back-btn.primary { background: #ff5d8f; border-color: #fff; color: #fff; box-shadow: 0 3px 0 rgba(164, 19, 60, .4); }
+      .back-btn.primary { background: #0f766e; border-color: #fff; color: #fff; box-shadow: 0 3px 0 rgba(11, 94, 99, .4); }
 
       /* ---------- Sections below ---------- */
       section.block { padding: 46px 0 8px; }
@@ -384,18 +383,18 @@
       .rarity-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
       .rarity-item {
         background: var(--panel); border: 2.5px dashed var(--line);
-        border-radius: 24px; padding: 18px 19px; box-shadow: 0 5px 0 rgba(214, 51, 108, .12);
+        border-radius: 24px; padding: 18px 19px; box-shadow: 0 5px 0 rgba(14, 124, 134, .12);
       }
       .rarity-item:nth-child(odd) { transform: rotate(-.8deg); }
       .rarity-item:nth-child(even) { transform: rotate(.8deg); }
       .rarity-item .sym {
-        font-size: 19px; line-height: 1; color: #d6336c;
+        font-size: 19px; line-height: 1; color: #0e7c86;
         background: var(--bg-2); width: 42px; height: 42px; border-radius: 50%;
         display: grid; place-items: center;
       }
       .rarity-item h3 { font-size: 19px; margin: 10px 0 5px; }
       .rarity-item p { margin: 0; color: var(--ink-2); font-size: 14px; font-weight: 600; }
-      .btn-dark { background: #44263f; color: #ffd6e8; }
+      .btn-dark { background: #173a3d; color: #bfeef2; }
       .btn-outline { background: var(--panel); color: var(--ink); border-color: var(--line); }
 
       footer {
@@ -408,7 +407,7 @@
       /* ---------- Pack modal ---------- */
       .modal-backdrop {
         position: fixed; inset: 0; z-index: 50; display: none;
-        background: rgba(68, 38, 63, .55); backdrop-filter: blur(4px);
+        background: rgba(23, 58, 61, .55); backdrop-filter: blur(4px);
         place-items: center; padding: 18px;
       }
       .modal-backdrop.open { display: grid; }
@@ -416,7 +415,7 @@
         background: var(--panel); color: var(--ink); border-radius: 30px;
         border: 3px dashed var(--accent-soft);
         max-width: 680px; width: 100%; padding: 27px 25px 23px;
-        box-shadow: 0 30px 70px rgba(68, 38, 63, .4); max-height: calc(100dvh - 40px); overflow-y: auto;
+        box-shadow: 0 30px 70px rgba(23, 58, 61, .4); max-height: calc(100dvh - 40px); overflow-y: auto;
         animation: pop .3s cubic-bezier(.2,.9,.3,1.3);
       }
       @keyframes pop { from { transform: scale(.92) translateY(14px) rotate(-1.5deg); opacity: 0; } }
@@ -424,26 +423,26 @@
       .modal .pack-note { color: var(--ink-2); margin: 6px 0 18px; font-weight: 700; }
       .pack-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; }
       .mini-card {
-        border-radius: 22px; padding: 14px 14px 12px; color: #44263f; min-height: 200px;
+        border-radius: 22px; padding: 14px 14px 12px; color: #173a3d; min-height: 200px;
         border: 4px solid #fff;
-        outline: 2px dashed rgba(164, 19, 60, .3); outline-offset: -10px;
+        outline: 2px dashed rgba(11, 94, 99, .3); outline-offset: -10px;
         display: flex; flex-direction: column;
         background: linear-gradient(155deg, var(--c1), var(--c2) 62%, var(--c3));
-        box-shadow: 0 12px 24px rgba(214, 51, 108, .22);
+        box-shadow: 0 12px 24px rgba(14, 124, 134, .22);
         animation: deal .35s cubic-bezier(.2,.9,.3,1.35) backwards;
       }
       .mini-card:nth-child(1) { transform: rotate(-1.6deg); }
       .mini-card:nth-child(2) { animation-delay: .07s; transform: rotate(1.2deg); }
       .mini-card:nth-child(3) { animation-delay: .14s; transform: rotate(-1deg); }
       @keyframes deal { from { transform: translateY(26px) rotate(-5deg); opacity: 0; } }
-      .mini-card .mc-rarity { font-size: 9.5px; font-weight: 900; letter-spacing: .05em; text-transform: uppercase; color: #a4133c; }
+      .mini-card .mc-rarity { font-size: 9.5px; font-weight: 900; letter-spacing: .05em; text-transform: uppercase; color: #0b5e63; }
       .mini-card .mc-name { font-family: "Fredoka", sans-serif; font-weight: 700; font-size: 18px; line-height: 1.1; margin-top: 5px; }
       .mini-card .mc-art {
         flex: 1; display: grid; place-items: center; padding: 6px 0; margin: 8px 0;
-        background: rgba(255,255,255,.72); border: 2px dashed rgba(90, 54, 83, .3); border-radius: 16px;
+        background: rgba(255,255,255,.72); border: 2px dashed rgba(39, 85, 90, .3); border-radius: 16px;
       }
       .mini-card .mc-art svg { width: 84%; max-height: 72px; }
-      .mini-card .mc-target { font-size: 10px; font-weight: 900; letter-spacing: .04em; text-transform: uppercase; color: #6d435f; }
+      .mini-card .mc-target { font-size: 10px; font-weight: 900; letter-spacing: .04em; text-transform: uppercase; color: #466a6b; }
       .modal-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
       .modal-actions .btn { flex: 1; justify-content: center; }
 
@@ -469,23 +468,23 @@
     </style>
   </head>
   <body>
-<nav style="text-align:center;padding:0.75rem 1rem;background:rgba(255,255,255,.85);border-bottom:2px dashed #f0bfd4;font-family:Nunito,Arial,sans-serif;color:#44263f;"><a href="index.html" style="color:#0b7a70;font-weight:800;">Serious Page</a> &nbsp;|&nbsp; <strong>Fun Version ✨</strong></nav>
+<nav style="text-align:center;padding:0.75rem 1rem;background:rgba(255,255,255,.85);border-bottom:2px dashed #99d5cf;font-family:Nunito,Arial,sans-serif;color:#173f3a;"><a href="index.html" style="color:#0b7a70;font-weight:800;">Serious Page</a> &nbsp;|&nbsp; <strong>Fun Version ✨</strong></nav>
 
     <header class="hero">
-      <span class="floaty f1" aria-hidden="true">♡</span><span class="floaty f2" aria-hidden="true">✦</span><span class="floaty f3" aria-hidden="true">♥</span><span class="floaty f4" aria-hidden="true">✦</span><span class="floaty f5" aria-hidden="true">♡</span>
+      <span class="floaty f1" aria-hidden="true">✦</span><span class="floaty f2" aria-hidden="true">✦</span><span class="floaty f3" aria-hidden="true">★</span><span class="floaty f4" aria-hidden="true">✦</span><span class="floaty f5" aria-hidden="true">✦</span>
       <div class="wrap hero-inner">
         <div>
-          <span class="pill"><span class="dot"></span> ♡ Mockup concept · Season 2027 ♡</span>
+          <span class="pill"><span class="dot"></span> ✦ Season 2027 ✦</span>
           <h1>Tucson Drug Club<br /><span class="sun">Trading Cards</span></h1>
           <span class="cute-badge">now with extra sparkle! ✦</span>
           <p class="tagline">Serious neuropharmacology. Questionable club name.</p>
           <p class="hero-sub">
-            Every seminar, reimagined as a collectible card — target, circuit, spice level
+            Every seminar, reimagined as a collectible card - target, circuit, spice level
             and all. Tap a card to flip it over for the real talk details and a
             predict-the-result poll. The first rule of Drug Club: bring a good question.
           </p>
           <div class="hero-actions">
-            <button class="btn btn-primary" id="openPackBtn" type="button">Open a pack ♡</button>
+            <button class="btn btn-primary" id="openPackBtn" type="button">Open a pack ✦</button>
             <a class="btn btn-ghost" href="#collection">Browse the collection</a>
           </div>
           <div class="hero-stats" aria-label="Collection at a glance">
@@ -520,11 +519,11 @@
 
     <main class="wrap">
       <div class="controls" id="collection">
-        <h2>The collection ♡</h2>
+        <h2>The collection ✦</h2>
         <p class="lede">
           Four upcoming talks plus eight archive favorites, pulled straight from the real
           <a href="https://tucsondrugclub.com/" target="_blank" rel="noopener">tucsondrugclub.com</a> lineup.
-          Stats are playful mockup ratings — rarity tracks topic spice and model-organism
+          Stats are playful ratings - rarity tracks topic spice and model-organism
           weirdness, never speaker worth. Everyone here is a first-ballot hall of famer.
         </p>
         <div class="control-row" role="group" aria-label="Filter cards">
@@ -545,7 +544,7 @@
 
       <section class="block" aria-labelledby="rarity-h">
         <h2 id="rarity-h">Rarity guide ✦</h2>
-        <p class="lede">How a card earns its shine in this mockup set.</p>
+        <p class="lede">How a card earns its shine in this set.</p>
         <div class="rarity-grid">
           <div class="rarity-item">
             <div class="sym" aria-hidden="true">◆</div>
@@ -560,7 +559,7 @@
           <div class="rarity-item">
             <div class="sym" aria-hidden="true">★★</div>
             <h3>Legendary</h3>
-            <p>Reserved for the genuinely improbable — a sheep model of Parkinson&rsquo;s, walking restored after spinal cord injury.</p>
+            <p>Reserved for the genuinely improbable - a sheep model of Parkinson&rsquo;s, walking restored after spinal cord injury.</p>
           </div>
           <div class="rarity-item">
             <div class="sym" aria-hidden="true">◆◆</div>
@@ -581,13 +580,13 @@
           postdocs, professors, industry scientists, and anyone else who wants to know more
           about neurobiology &amp; drugs!
         </p>
-        <p>Talk titles, speakers, and dates from tucsondrugclub.com. Card stats, moves, and flavor text are a playful mockup.</p>
+        <p>Talk titles, speakers, and dates from tucsondrugclub.com. Card stats and moves are playful inventions.</p>
       </div>
     </footer>
 
     <div class="modal-backdrop" id="packModal" role="dialog" aria-modal="true" aria-labelledby="packTitle">
       <div class="modal">
-        <h2 id="packTitle">Your pack ♡</h2>
+        <h2 id="packTitle">Your pack ✦</h2>
         <p class="pack-note" id="packNote">Three cards, fresh from the booster.</p>
         <div class="pack-cards" id="packCards"></div>
         <div class="modal-actions">
@@ -600,23 +599,23 @@
 
     <script>
       var MOTIFS = {
-        circuit: '<svg viewBox="0 0 200 120" fill="none" stroke="#5a3653" stroke-width="2.5" stroke-linecap="round"><path d="M100 108 V64 M100 64 L58 34 M100 64 L142 34 M100 64 V26 M58 34 L34 18 M58 34 L66 12 M142 34 L166 18 M142 34 L134 12"/><g fill="#e75480" stroke="none"><circle cx="100" cy="108" r="6"/><circle cx="100" cy="64" r="5"/><circle cx="58" cy="34" r="5"/><circle cx="142" cy="34" r="5"/><circle cx="100" cy="22" r="6"/><circle cx="32" cy="16" r="4"/><circle cx="68" cy="10" r="4"/><circle cx="168" cy="16" r="4"/><circle cx="132" cy="10" r="4"/></g></svg>',
-        rings: '<svg viewBox="0 0 200 120" fill="none" stroke="#5a3653" stroke-width="2.5" stroke-linejoin="round"><path d="M70 30 L102 48 V84 L70 102 L38 84 V48 Z"/><circle cx="70" cy="66" r="13"/><path d="M102 48 L132 30 L162 48 V82 L132 100 L102 84"/><path d="M132 30 V12 M162 82 L182 94"/></svg>',
-        astrocyte: '<svg viewBox="0 0 200 120" fill="none" stroke="#5a3653" stroke-width="2.5" stroke-linecap="round"><path d="M100 60 C80 44 62 46 44 30 M100 60 C84 78 64 80 46 94 M100 60 C120 44 138 46 156 30 M100 60 C116 78 136 80 154 94 M100 60 C96 40 104 28 100 12 M100 60 C104 80 96 92 100 108"/><circle cx="100" cy="60" r="15" fill="rgba(231,84,128,.25)"/><circle cx="100" cy="60" r="6" fill="#e75480" stroke="none"/><g fill="#e75480" stroke="none"><circle cx="42" cy="28" r="4"/><circle cx="44" cy="96" r="4"/><circle cx="158" cy="28" r="4"/><circle cx="156" cy="96" r="4"/><circle cx="100" cy="10" r="4"/><circle cx="100" cy="110" r="4"/></g></svg>',
-        brainstem: '<svg viewBox="0 0 200 120" fill="none" stroke="#5a3653" stroke-width="2.5"><ellipse cx="100" cy="26" rx="42" ry="16"/><ellipse cx="100" cy="54" rx="32" ry="14"/><ellipse cx="100" cy="80" rx="23" ry="12"/><path d="M100 92 V112" stroke-linecap="round"/><path d="M58 26 H34 M142 26 H166 M68 54 H46 M132 54 H154" stroke-linecap="round"/><g fill="#e75480" stroke="none"><circle cx="30" cy="26" r="4"/><circle cx="170" cy="26" r="4"/><circle cx="42" cy="54" r="4"/><circle cx="158" cy="54" r="4"/></g></svg>',
-        sheep: '<svg viewBox="0 0 200 120" fill="none" stroke="#5a3653" stroke-width="2.5" stroke-linecap="round"><g fill="rgba(231,84,128,.22)"><circle cx="68" cy="56" r="23"/><circle cx="98" cy="46" r="25"/><circle cx="120" cy="64" r="21"/></g><ellipse cx="152" cy="56" rx="14" ry="18"/><path d="M144 42 C137 33 128 33 124 40 M160 42 C166 34 173 34 176 40"/><circle cx="147" cy="52" r="2.6" fill="#e75480" stroke="none"/><circle cx="157" cy="52" r="2.6" fill="#e75480" stroke="none"/><path d="M76 82 V104 M112 84 V104"/></svg>',
-        dog: '<svg viewBox="0 0 200 120" fill="none" stroke="#5a3653" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M62 22 C48 40 46 66 56 88 C64 104 84 112 102 106 L148 92 C160 88 162 74 152 68 L118 52 C112 34 96 20 78 18 Z"/><path d="M70 26 C58 44 58 66 66 82"/><circle cx="98" cy="56" r="4" fill="#e75480" stroke="none"/><path d="M148 92 C156 96 158 102 154 108"/><path d="M30 34 a26 26 0 0 1 0 44 M18 24 a40 40 0 0 1 0 64" opacity=".75"/></svg>',
-        spiral: '<svg viewBox="0 0 200 120" fill="none" stroke="#5a3653" stroke-width="2.5" stroke-linecap="round"><path d="M100 60 m0 -6 a6 6 0 0 1 6 6 a12 12 0 0 1 -12 12 a20 20 0 0 1 -20 -20 a30 30 0 0 1 30 -30 a42 42 0 0 1 42 42 a54 54 0 0 1 -54 54"/><circle cx="100" cy="60" r="4" fill="#e75480" stroke="none"/><g fill="#e75480" stroke="none" opacity=".85"><circle cx="38" cy="24" r="3.5"/><circle cx="168" cy="30" r="3.5"/><circle cx="160" cy="100" r="3.5"/><circle cx="34" cy="98" r="3.5"/></g></svg>',
-        leaf: '<svg viewBox="0 0 200 120" fill="none" stroke="#5a3653" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><path d="M52 34 L82 52 V86 L52 104 L22 86 V52 Z"/><circle cx="52" cy="69" r="11"/><path d="M118 96 C118 58 140 30 178 20 C180 60 158 92 118 96 Z"/><path d="M118 96 C132 70 150 46 172 28"/></svg>',
-        spine: '<svg viewBox="0 0 200 120" fill="none" stroke="#5a3653" stroke-width="2.5"><g fill="rgba(231,84,128,.18)"><rect x="76" y="10" width="48" height="15" rx="7"/><rect x="76" y="33" width="48" height="15" rx="7"/><rect x="76" y="56" width="48" height="15" rx="7"/><rect x="76" y="79" width="48" height="15" rx="7"/></g><path d="M100 25 V33 M100 48 V56 M100 71 V79 M100 94 V110" stroke-linecap="round"/><path d="M76 40 H48 M124 40 H152 M76 86 H48 M124 86 H152" stroke-linecap="round"/><g fill="#e75480" stroke="none"><circle cx="44" cy="40" r="4"/><circle cx="156" cy="40" r="4"/><circle cx="44" cy="86" r="4"/><circle cx="156" cy="86" r="4"/></g></svg>',
-        wave: '<svg viewBox="0 0 200 120" fill="none" stroke="#5a3653" stroke-width="2.5" stroke-linecap="round"><path d="M12 42 C36 14 58 70 82 42 C106 14 128 70 152 42 C166 26 180 30 190 42"/><path d="M12 78 C36 50 58 106 82 78 C106 50 128 106 152 78 C166 62 180 66 190 78" opacity=".65"/><g fill="#e75480" stroke="none"><circle cx="82" cy="42" r="5"/><circle cx="152" cy="78" r="5"/></g></svg>',
-        endocrine: '<svg viewBox="0 0 200 120" fill="none" stroke="#5a3653" stroke-width="2.5"><circle cx="52" cy="38" r="17"/><circle cx="104" cy="62" r="23" fill="rgba(231,84,128,.18)"/><circle cx="154" cy="36" r="14"/><circle cx="150" cy="88" r="11"/><path d="M67 47 L84 54 M122 48 L141 42 M118 80 L140 85" stroke-linecap="round"/><circle cx="104" cy="62" r="6" fill="#e75480" stroke="none"/></svg>',
-        mito: '<svg viewBox="0 0 200 120" fill="none" stroke="#5a3653" stroke-width="2.5" stroke-linecap="round"><ellipse cx="100" cy="60" rx="66" ry="38" transform="rotate(-14 100 60)"/><path d="M52 74 C66 50 78 86 92 60 C106 34 118 78 132 52 C140 38 148 44 154 40"/><g fill="#e75480" stroke="none"><circle cx="70" cy="44" r="3.5"/><circle cx="124" cy="80" r="3.5"/><circle cx="146" cy="66" r="3.5"/></g></svg>'
+        circuit: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5" stroke-linecap="round"><path d="M100 108 V64 M100 64 L58 34 M100 64 L142 34 M100 64 V26 M58 34 L34 18 M58 34 L66 12 M142 34 L166 18 M142 34 L134 12"/><g fill="#f59e0b" stroke="none"><circle cx="100" cy="108" r="6"/><circle cx="100" cy="64" r="5"/><circle cx="58" cy="34" r="5"/><circle cx="142" cy="34" r="5"/><circle cx="100" cy="22" r="6"/><circle cx="32" cy="16" r="4"/><circle cx="68" cy="10" r="4"/><circle cx="168" cy="16" r="4"/><circle cx="132" cy="10" r="4"/></g></svg>',
+        rings: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5" stroke-linejoin="round"><path d="M70 30 L102 48 V84 L70 102 L38 84 V48 Z"/><circle cx="70" cy="66" r="13"/><path d="M102 48 L132 30 L162 48 V82 L132 100 L102 84"/><path d="M132 30 V12 M162 82 L182 94"/></svg>',
+        astrocyte: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5" stroke-linecap="round"><path d="M100 60 C80 44 62 46 44 30 M100 60 C84 78 64 80 46 94 M100 60 C120 44 138 46 156 30 M100 60 C116 78 136 80 154 94 M100 60 C96 40 104 28 100 12 M100 60 C104 80 96 92 100 108"/><circle cx="100" cy="60" r="15" fill="rgba(245,158,11,.25)"/><circle cx="100" cy="60" r="6" fill="#f59e0b" stroke="none"/><g fill="#f59e0b" stroke="none"><circle cx="42" cy="28" r="4"/><circle cx="44" cy="96" r="4"/><circle cx="158" cy="28" r="4"/><circle cx="156" cy="96" r="4"/><circle cx="100" cy="10" r="4"/><circle cx="100" cy="110" r="4"/></g></svg>',
+        brainstem: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5"><ellipse cx="100" cy="26" rx="42" ry="16"/><ellipse cx="100" cy="54" rx="32" ry="14"/><ellipse cx="100" cy="80" rx="23" ry="12"/><path d="M100 92 V112" stroke-linecap="round"/><path d="M58 26 H34 M142 26 H166 M68 54 H46 M132 54 H154" stroke-linecap="round"/><g fill="#f59e0b" stroke="none"><circle cx="30" cy="26" r="4"/><circle cx="170" cy="26" r="4"/><circle cx="42" cy="54" r="4"/><circle cx="158" cy="54" r="4"/></g></svg>',
+        sheep: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5" stroke-linecap="round"><g fill="rgba(245,158,11,.22)"><circle cx="68" cy="56" r="23"/><circle cx="98" cy="46" r="25"/><circle cx="120" cy="64" r="21"/></g><ellipse cx="152" cy="56" rx="14" ry="18"/><path d="M144 42 C137 33 128 33 124 40 M160 42 C166 34 173 34 176 40"/><circle cx="147" cy="52" r="2.6" fill="#f59e0b" stroke="none"/><circle cx="157" cy="52" r="2.6" fill="#f59e0b" stroke="none"/><path d="M76 82 V104 M112 84 V104"/></svg>',
+        dog: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M62 22 C48 40 46 66 56 88 C64 104 84 112 102 106 L148 92 C160 88 162 74 152 68 L118 52 C112 34 96 20 78 18 Z"/><path d="M70 26 C58 44 58 66 66 82"/><circle cx="98" cy="56" r="4" fill="#f59e0b" stroke="none"/><path d="M148 92 C156 96 158 102 154 108"/><path d="M30 34 a26 26 0 0 1 0 44 M18 24 a40 40 0 0 1 0 64" opacity=".75"/></svg>',
+        spiral: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5" stroke-linecap="round"><path d="M100 60 m0 -6 a6 6 0 0 1 6 6 a12 12 0 0 1 -12 12 a20 20 0 0 1 -20 -20 a30 30 0 0 1 30 -30 a42 42 0 0 1 42 42 a54 54 0 0 1 -54 54"/><circle cx="100" cy="60" r="4" fill="#f59e0b" stroke="none"/><g fill="#f59e0b" stroke="none" opacity=".85"><circle cx="38" cy="24" r="3.5"/><circle cx="168" cy="30" r="3.5"/><circle cx="160" cy="100" r="3.5"/><circle cx="34" cy="98" r="3.5"/></g></svg>',
+        leaf: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><path d="M52 34 L82 52 V86 L52 104 L22 86 V52 Z"/><circle cx="52" cy="69" r="11"/><path d="M118 96 C118 58 140 30 178 20 C180 60 158 92 118 96 Z"/><path d="M118 96 C132 70 150 46 172 28"/></svg>',
+        spine: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5"><g fill="rgba(245,158,11,.18)"><rect x="76" y="10" width="48" height="15" rx="7"/><rect x="76" y="33" width="48" height="15" rx="7"/><rect x="76" y="56" width="48" height="15" rx="7"/><rect x="76" y="79" width="48" height="15" rx="7"/></g><path d="M100 25 V33 M100 48 V56 M100 71 V79 M100 94 V110" stroke-linecap="round"/><path d="M76 40 H48 M124 40 H152 M76 86 H48 M124 86 H152" stroke-linecap="round"/><g fill="#f59e0b" stroke="none"><circle cx="44" cy="40" r="4"/><circle cx="156" cy="40" r="4"/><circle cx="44" cy="86" r="4"/><circle cx="156" cy="86" r="4"/></g></svg>',
+        wave: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5" stroke-linecap="round"><path d="M12 42 C36 14 58 70 82 42 C106 14 128 70 152 42 C166 26 180 30 190 42"/><path d="M12 78 C36 50 58 106 82 78 C106 50 128 106 152 78 C166 62 180 66 190 78" opacity=".65"/><g fill="#f59e0b" stroke="none"><circle cx="82" cy="42" r="5"/><circle cx="152" cy="78" r="5"/></g></svg>',
+        endocrine: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5"><circle cx="52" cy="38" r="17"/><circle cx="104" cy="62" r="23" fill="rgba(245,158,11,.18)"/><circle cx="154" cy="36" r="14"/><circle cx="150" cy="88" r="11"/><path d="M67 47 L84 54 M122 48 L141 42 M118 80 L140 85" stroke-linecap="round"/><circle cx="104" cy="62" r="6" fill="#f59e0b" stroke="none"/></svg>',
+        mito: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5" stroke-linecap="round"><ellipse cx="100" cy="60" rx="66" ry="38" transform="rotate(-14 100 60)"/><path d="M52 74 C66 50 78 86 92 60 C106 34 118 78 132 52 C140 38 148 44 154 40"/><g fill="#f59e0b" stroke="none"><circle cx="70" cy="44" r="3.5"/><circle cx="124" cy="80" r="3.5"/><circle cx="146" cy="66" r="3.5"/></g></svg>'
       };
 
       var CARDS = [
         {
-          no: "TDC-001", upcoming: true, name: "Caroline Machado Kopruszinski", shortName: "Kopruszinski",
+          no: "TDC-009", upcoming: true, name: "Caroline Machado Kopruszinski", shortName: "Kopruszinski",
           role: "Research Asst. Professor · UA",
           fullRole: "Research Assistant Professor, Department of Medical Pharmacology, University of Arizona",
           title: "Identification of a Central CGRP Circuit for Trigeminal V1-Mediated Migraine-like Pain",
@@ -628,12 +627,11 @@
           move: "V1 Circuit Trace", dmg: 80, moveText: "Follow the trigeminal wiring until migraine has nowhere left to hide.",
           spice: 4, translation: 68, circuitry: 5,
           weakness: "Reviewer 2 ×2", resistance: "Hype −30",
-          why: "Pinpoints the central circuit where CGRP drives migraine-like pain — the kind of map that tells drug hunters exactly where to aim.",
-          flavor: "“It is not ‘just a headache.’ It never was.”",
+          why: "Pinpoints the central circuit where CGRP drives migraine-like pain - the kind of map that tells drug hunters exactly where to aim.",
           pollQ: "Blocking this central CGRP circuit will…", pollA: "Shut down migraine-like pain", pollB: "Only take the edge off"
         },
         {
-          no: "TDC-002", upcoming: true, name: "Susan Ingram", shortName: "Ingram",
+          no: "TDC-010", upcoming: true, name: "Susan Ingram", shortName: "Ingram",
           role: "Professor · CU Anschutz",
           fullRole: "Professor of Anesthesiology, University of Colorado Anschutz",
           title: "Glucocorticoid control of endocannabinoid signaling in inflammation",
@@ -645,29 +643,27 @@
           move: "Glucocorticoid Brake", dmg: 70, moveText: "Apply the body’s own steroid signal to tune its cannabis-like system.",
           spice: 3, translation: 62, circuitry: 3,
           weakness: "Chronic stress ×2", resistance: "Overclaiming −30",
-          why: "Shows how stress hormones steer the endocannabinoid system during inflammation — two famous systems, one control knob.",
-          flavor: "“Your body makes its own cannabinoids. It also makes the manager who supervises them.”",
-          pollQ: "Glucocorticoids will turn endocannabinoid signaling…", pollA: "Up — more braking", pollB: "Down — less braking"
+          why: "Shows how stress hormones steer the endocannabinoid system during inflammation - two famous systems, one control knob.",
+          pollQ: "Glucocorticoids will turn endocannabinoid signaling…", pollA: "Up - more braking", pollB: "Down - less braking"
         },
         {
-          no: "TDC-003", upcoming: true, name: "Alexandre Charlet", shortName: "Charlet",
+          no: "TDC-011", upcoming: true, name: "Alexandre Charlet", shortName: "Charlet",
           role: "Research Director · INCI, Strasbourg",
           fullRole: "Research Director, Peptidergic Control of Emotions Team, Institute of Cellular and Integrative Neurosciences",
           title: "Astrocytes, Oxytocin, and Pain Modulation in the Periaqueductal Grey",
           date: "2027-04-12", time: "8:00 AM Arizona", utcStart: "20270412T150000Z", utcEnd: "20270412T160000Z",
           type: "Pain · Glia + Peptide", target: "Target: Oxytocin / PAG", hp: 150,
           rarity: "holo", rarityLabel: "★ Holo Rare", motif: "astrocyte",
-          colors: ["#f3e2ff", "#d9b8ff", "#ffb8dd"],
+          colors: ["#f3e2ff", "#d9b8ff", "#a8e6ff"],
           ability: "Time-Zone Boss Fight", abilityText: "An 8 AM Arizona start. Coffee is not optional; it is a co-author.",
           move: "Oxytocin Aura", dmg: 90, moveText: "Astrocytes in the PAG release the cuddle hormone’s pain-dampening signal.",
           spice: 5, translation: 55, circuitry: 4,
           weakness: "Alarm clocks ×2", resistance: "Cynicism −30",
-          why: "Puts astrocytes — long cast as support staff — in charge of oxytocin-driven pain control in the brain’s descending brake pedal, the PAG.",
-          flavor: "“The love hormone has a day job, and it is analgesia.”",
+          why: "Puts astrocytes - long cast as support staff - in charge of oxytocin-driven pain control in the brain’s descending brake pedal, the PAG.",
           pollQ: "Astrocyte oxytocin signaling in the PAG will prove…", pollA: "Necessary for pain relief", pollB: "Helpful but redundant"
         },
         {
-          no: "TDC-004", upcoming: true, name: "Jordan McCall", shortName: "McCall",
+          no: "TDC-012", upcoming: true, name: "Jordan McCall", shortName: "McCall",
           role: "Assoc. Professor · WashU Medicine",
           fullRole: "Associate Professor, Department of Anesthesiology, Washington University School of Medicine",
           title: "A brainstem paradox and a route to circuit-selective pain pharmacology",
@@ -680,7 +676,6 @@
           spice: 4, translation: 72, circuitry: 5,
           weakness: "Blunt drugs ×2", resistance: "Side effects −30",
           why: "Uses a brainstem paradox to chart a path toward pain drugs that act on one circuit instead of carpet-bombing the whole system.",
-          flavor: "“Specificity is the side-effect profile.”",
           pollQ: "The paradox will resolve in favor of…", pollA: "Distinct cell populations", pollB: "Timing / state dependence"
         },
         {
@@ -691,34 +686,32 @@
           date: "2026-08-17", time: "4:00 PM Arizona",
           type: "Translation", target: "Model: Sheep (!)", hp: 170,
           rarity: "legendary", rarityLabel: "★★ Legendary", motif: "sheep",
-          colors: ["#fff3c4", "#ffe08a", "#ffc7d9"],
+          colors: ["#fff3c4", "#ffe08a", "#9fe8cf"],
           ability: "Ewe-Nique Model", abilityText: "When the mouse brain is too small to answer the question, bring in the sheep.",
           move: "Translational Leap", dmg: 110, moveText: "A brain big enough to test therapies the way a human brain would meet them.",
           spice: 5, translation: 84, circuitry: 3,
           weakness: "Fences ×2", resistance: "Mouse-only −30",
           why: "Builds a sheep model of Parkinson’s to close the gap between rodent results and human trials.",
-          flavor: "“Count sheep. Then count neurons. Both help you sleep on the data.”",
           fieldNote: "Archive pull of the season. If you only keep one card in a binder sleeve, the sheep has earned it."
         },
         {
-          no: "TDC-006", upcoming: false, name: "Laura Veronica Cuaya Retana", shortName: "Cuaya Retana",
+          no: "TDC-007", upcoming: false, name: "Laura Veronica Cuaya Retana", shortName: "Cuaya Retana",
           role: "Postdoc · University of Vienna",
           fullRole: "Postdoctoral Fellow, Comparative Canine Neuroimaging Unit, University of Vienna",
           title: "Recognition of Language And Affect by Canines",
           date: "2026-10-12", time: "4:00 PM Arizona",
           type: "Cognition · Canine", target: "Model: Dog", hp: 130,
           rarity: "holo", rarityLabel: "★ Holo Rare", motif: "dog",
-          colors: ["#ffe0ec", "#ffb3cd", "#ffd6a5"],
+          colors: ["#d9f2ff", "#8fd8f2", "#ffd6a5"],
           ability: "Good Listener", abilityText: "Knows the word, knows the tone, knows exactly which one you meant.",
-          move: "Tone + Word Combo", dmg: 70, moveText: "Separate what you said from how you said it — the dog brain already does.",
+          move: "Tone + Word Combo", dmg: 70, moveText: "Separate what you said from how you said it - the dog brain already does.",
           spice: 4, translation: 48, circuitry: 3,
           weakness: "Squirrels ×2", resistance: "Baby talk −30",
-          why: "Tests how dogs’ brains process human words and emotional tone — language science with the best study participants alive.",
-          flavor: "“He knows what ‘walk’ means. He has always known.”",
+          why: "Tests how dogs’ brains process human words and emotional tone - language science with the best study participants alive.",
           fieldNote: "Highest tail-wag rating in club history. No notes."
         },
         {
-          no: "TDC-007", upcoming: false, name: "Anita Koshy", shortName: "Koshy",
+          no: "TDC-004", upcoming: false, name: "Anita Koshy", shortName: "Koshy",
           role: "Professor · Univ. of Arizona",
           fullRole: "Associate Dean of Career Development, Professor of Neurology, Immunobiology & Medicine, College of Medicine, University of Arizona",
           title: "Toxoplasma & The Brain",
@@ -731,11 +724,10 @@
           spice: 5, translation: 58, circuitry: 3,
           weakness: "Cat litter ×2", resistance: "Complacency −30",
           why: "Follows Toxoplasma inside the brain to see how infection, immunity, and neural function collide.",
-          flavor: "“The brain is not sterile, and it is not entirely yours.”",
           fieldNote: "The talk most likely to make you side-eye your cat on the drive home."
         },
         {
-          no: "TDC-008", upcoming: false, name: "John Streicher", shortName: "Streicher",
+          no: "TDC-001", upcoming: false, name: "John Streicher", shortName: "Streicher",
           role: "Professor of Pharmacology · UA",
           fullRole: "Professor of Pharmacology, University of Arizona",
           title: "Terpenes from Cannabis sativa Block Chronic Pain and Opioid Reward via the Adenosine A2a Receptor",
@@ -743,16 +735,15 @@
           type: "Pain · Cannabis", target: "Target: Adenosine A2a", hp: 150,
           rarity: "holo", rarityLabel: "★ Holo Rare", motif: "leaf",
           colors: ["#eaffd9", "#c4f0a8", "#d9f7ec"],
-          ability: "Not the Usual Suspects", abilityText: "Skip THC — the smell molecules do pharmacology too.",
+          ability: "Not the Usual Suspects", abilityText: "Skip THC - the smell molecules do pharmacology too.",
           move: "Terpene Block", dmg: 90, moveText: "Blunt chronic pain and opioid reward through one adenosine receptor.",
           spice: 5, translation: 76, circuitry: 2,
           weakness: "Schedule I paperwork ×2", resistance: "Entourage hype −30",
-          why: "Shows cannabis terpenes can fight pain and opioid reward via the adenosine A2a receptor — a cleaner target than the usual suspects.",
-          flavor: "“The aroma was a mechanism all along.”",
+          why: "Shows cannabis terpenes can fight pain and opioid reward via the adenosine A2a receptor - a cleaner target than the usual suspects.",
           fieldNote: "Peak Drug Club: the name of the club, the plant, and a receptor walk into a seminar."
         },
         {
-          no: "TDC-009", upcoming: false, name: "Marina Martinez", shortName: "Martinez",
+          no: "TDC-008", upcoming: false, name: "Marina Martinez", shortName: "Martinez",
           role: "Assoc. Professor · Montréal",
           fullRole: "Associate Professor, Department of Neuroscience, Université de Montréal",
           title: "Restoring Walking After Spinal Cord Injury with Neurostimulation: Preclinical Evidence",
@@ -763,47 +754,44 @@
           ability: "Second Steps", abilityText: "Wake the spinal circuitry below the injury and let it remember walking.",
           move: "Neurostim Surge", dmg: 120, moveText: "Timed stimulation turns a silent cord back into a stepping circuit.",
           spice: 4, translation: 88, circuitry: 5,
-          weakness: "Scar tissue ×2", resistance: "‘Irreversible’ −30",
-          why: "Preclinical evidence that neurostimulation can restore walking after spinal cord injury — bench work with a bedside in sight.",
-          flavor: "“The cord remembers. It just needs the signal.”",
+          weakness: "Scar tissue ×2", resistance: "Irreversible −30",
+          why: "Preclinical evidence that neurostimulation can restore walking after spinal cord injury - bench work with a bedside in sight.",
           fieldNote: "The card you show people who ask what pharmacology-adjacent neuroscience is for."
         },
         {
-          no: "TDC-010", upcoming: false, name: "Massieh Moayedi & Stephanie Bourke", shortName: "Moayedi & Bourke",
+          no: "TDC-006", upcoming: false, name: "Massieh Moayedi & Stephanie Bourke", shortName: "Moayedi & Bourke",
           role: "Assoc. Professor + Postdoc · U of Toronto",
           fullRole: "Dr. Massieh Moayedi, Associate Professor, and Dr. Stephanie Bourke, Postdoctoral Researcher, University of Toronto",
           title: "Stress, Pain, and the Endocannabinoid System: Evidence from Rodent and Human Studies",
           date: "2026-09-28", time: "4:00 PM Arizona",
           type: "Pain · Tag Team", target: "Model: Rodent + Human", hp: 160,
           rarity: "rare", rarityLabel: "◆◆ Tag Team", motif: "wave",
-          colors: ["#f5d0fe", "#e9b8ff", "#bfdbfe"],
+          colors: ["#e2e2ff", "#c4b5fd", "#bfdbfe"],
           ability: "Two-Species Combo", abilityText: "Rodent mechanism + human evidence. No hand-waving.",
           move: "Stress Test", dmg: 90, moveText: "Push the endocannabinoid system with stress and watch pain change its mind.",
           spice: 4, translation: 80, circuitry: 3,
-          weakness: "Deadlines ×2", resistance: "‘Just relax’ −30",
+          weakness: "Deadlines ×2", resistance: "Just relax −30",
           why: "Pairs rodent and human evidence on how stress, pain, and the endocannabinoid system push on each other.",
-          flavor: "“Stress is a drug. Dose matters.”",
           fieldNote: "Tag-team rules: both speakers must be cited, or the card doesn’t count."
         },
         {
-          no: "TDC-011", upcoming: false, name: "Heather Patisaul", shortName: "Patisaul",
+          no: "TDC-003", upcoming: false, name: "Heather Patisaul", shortName: "Patisaul",
           role: "Scientific Director · NIEHS",
           fullRole: "Scientific Director, Division of Translational Toxicology / Mechanistic Toxicology Branch, NIEHS",
           title: "Neuroendocrine Disruption",
           date: "2026-04-20", time: "4:00 PM Arizona",
           type: "Toxicology · Hormones", target: "Target: Endocrine system", hp: 140,
           rarity: "rare", rarityLabel: "◆ Rare", motif: "endocrine",
-          colors: ["#ffe4e6", "#ffb8c5", "#ffd6ff"],
+          colors: ["#e6e2ff", "#b8c6ff", "#a5f3fc"],
           ability: "Dose = Disruption", abilityText: "Hormone signals are whispers. Endocrine disruptors shout over them.",
           move: "Signal Jam", dmg: 80, moveText: "Show how everyday chemicals hijack the brain’s hormonal wiring.",
           spice: 4, translation: 74, circuitry: 2,
           weakness: "Plasticizers ×2", resistance: "Dose denial −30",
           why: "Maps how endocrine-disrupting chemicals interfere with hormone signaling in the developing and adult brain.",
-          flavor: "“Everything is a drug if the receptor believes it.”",
           fieldNote: "Pairs dangerously well with the phthalates card in the full archive. Collect both, question your water bottle."
         },
         {
-          no: "TDC-012", upcoming: false, name: "Vanessa Olzon Zambelli", shortName: "Zambelli",
+          no: "TDC-002", upcoming: false, name: "Vanessa Olzon Zambelli", shortName: "Zambelli",
           role: "Senior Scientist · Butantan Institute",
           fullRole: "Senior Scientist at the Butantan Institute",
           title: "Targeting Mitochondria for Pain Control",
@@ -811,12 +799,11 @@
           type: "Pain · Organelle", target: "Target: Mitochondria", hp: 140,
           rarity: "rare", rarityLabel: "◆ Rare", motif: "mito",
           colors: ["#ffedd5", "#ffcf9e", "#fff3c4"],
-          ability: "Powerhouse Play", abilityText: "Powerhouse of the cell — and of pain control too.",
+          ability: "Powerhouse Play", abilityText: "Powerhouse of the cell - and of pain control too.",
           move: "Organelle Strike", dmg: 80, moveText: "Aim analgesia at the energy machinery inside the neuron.",
           spice: 3, translation: 66, circuitry: 2,
           weakness: "Free radicals ×2", resistance: "Textbook jokes −30",
-          why: "Targets mitochondria — the cell’s energy organelle — as a lever for controlling pain at its metabolic source.",
-          flavor: "“Yes, that mitochondria. No, the joke never dies.”",
+          why: "Targets mitochondria - the cell’s energy organelle - as a lever for controlling pain at its metabolic source.",
           fieldNote: "Every cohort has one mitochondria card. This one actually earns the slot."
         }
       ];
@@ -883,10 +870,9 @@
               '<div class="back-title">' + esc(c.title) + '</div>' +
               '<div class="back-speaker"><b>Dr. ' + esc(c.name) + '</b><span>' + esc(c.fullRole) + '</span></div>' +
               '<div class="why"><label>Why it matters, in one sentence</label>' + esc(c.why) + '</div>' +
-              '<p class="flavor">' + esc(c.flavor) + '</p>' +
               pollOrNote +
               '<div class="back-actions">' + calBtn +
-                '<button type="button" class="back-btn" data-unflip="' + idx + '">Flip back ♡</button>' +
+                '<button type="button" class="back-btn" data-unflip="' + idx + '">Flip back ✦</button>' +
               '</div>' +
             '</div>' +
           '</div>' +
@@ -921,7 +907,7 @@
       function updateProgress() {
         var n = Object.keys(flipped).filter(function (k) { return flipped[k]; }).length;
         document.getElementById("flipCount").textContent =
-          n === CARDS.length ? "Full set flipped ♡ Collector status: legendary." :
+          n === CARDS.length ? "Full set flipped ✦ Collector status: legendary." :
           "Flipped " + n + " of " + CARDS.length + " cards";
         document.getElementById("flipFill").style.width = (n / CARDS.length * 100) + "%";
       }
@@ -976,13 +962,13 @@
 
       function downloadICS(c) {
         var ics = [
-          "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Tucson Drug Club//Trading Cards Mockup//EN",
+          "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Tucson Drug Club//Trading Cards//EN",
           "BEGIN:VEVENT",
           "UID:" + c.no.toLowerCase() + "@tucsondrugclub.com",
           "DTSTAMP:" + c.utcStart,
           "DTSTART:" + c.utcStart,
           "DTEND:" + c.utcEnd,
-          "SUMMARY:Tucson Drug Club — Dr. " + c.name + ": " + c.title,
+          "SUMMARY:Tucson Drug Club - Dr. " + c.name + ": " + c.title,
           "DESCRIPTION:" + c.why + " Speaker: Dr. " + c.name + ", " + c.fullRole + ". Details: https://tucsondrugclub.com/",
           "END:VEVENT", "END:VCALENDAR"
         ].join("\r\n");
