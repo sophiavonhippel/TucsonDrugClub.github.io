@@ -367,14 +367,16 @@
       .poll-btn:hover { transform: translateY(-2px) rotate(-.6deg); border-color: var(--accent-soft); }
       .poll-btn[aria-pressed="true"] { background: #0f766e; color: #fff; border-color: #fff; box-shadow: 0 3px 0 rgba(11, 94, 99, .4); }
       .poll-note { font-size: 12.5px; font-weight: 700; color: var(--ink-2); margin-top: 8px; min-height: 1.2em; }
-      .back-actions { display: flex; gap: 8px; margin-top: auto; padding-top: 14px; }
+      .back-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: auto; padding-top: 14px; }
       .back-btn {
-        flex: 1; border-radius: 999px; padding: 10px 12px; font-weight: 900; font-size: 13.5px;
+        display: inline-flex; align-items: center; justify-content: center; text-align: center;
+        border-radius: 999px; padding: 10px 12px; font-weight: 900; font-size: 13.5px;
         border: 2.5px solid var(--line); background: var(--bg); color: var(--ink);
-        transition: transform .15s ease;
+        text-decoration: none; transition: transform .15s ease;
       }
       .back-btn:hover { transform: translateY(-2px); }
       .back-btn.primary { background: #0f766e; border-color: #fff; color: #fff; box-shadow: 0 3px 0 rgba(11, 94, 99, .4); }
+      .back-btn.wide { grid-column: 1 / -1; }
 
       /* ---------- Sections below ---------- */
       section.block { padding: 46px 0 8px; }
@@ -402,7 +404,7 @@
         border-top: 3px dashed var(--line); color: var(--ink-2); font-size: 14px; font-weight: 600;
       }
       footer .disc { font-family: "Gaegu", cursive; font-weight: 700; font-size: 24px; color: var(--ink); margin-bottom: 6px; }
-      footer p { margin: 4px 0; max-width: 46rem; }
+      footer p { margin: 4px 0; max-width: none; width: 100%; }
 
       /* ---------- Pack modal ---------- */
       .modal-backdrop {
@@ -840,7 +842,10 @@
             '</div></div>'
           : '<div class="poll"><label>Field notes</label><p style="font-weight:400">' + esc(c.fieldNote) + '</p></div>';
         var calBtn = c.upcoming
-          ? '<button type="button" class="back-btn primary" data-cal="' + idx + '">Add to calendar</button>'
+          ? '<a class="back-btn primary wide" href="' + esc(googleCalUrl(c)) + '" target="_blank" rel="noopener" ' +
+              'aria-label="Add ' + esc(c.shortName) + ' talk to Google Calendar">Add to Google Calendar</a>' +
+            '<button type="button" class="back-btn" data-cal="' + idx + '" ' +
+              'aria-label="Download calendar file (.ics) for ' + esc(c.shortName) + ' talk">Download .ics</button>'
           : "";
         return '' +
         '<article class="tcard rarity-' + c.rarity + (flipped[idx] ? " flipped" : "") + '" data-idx="' + idx + '" ' +
@@ -872,7 +877,7 @@
               '<div class="why"><label>Why it matters, in one sentence</label>' + esc(c.why) + '</div>' +
               pollOrNote +
               '<div class="back-actions">' + calBtn +
-                '<button type="button" class="back-btn" data-unflip="' + idx + '">Flip back ✦</button>' +
+                '<button type="button" class="back-btn' + (c.upcoming ? "" : " wide") + '" data-unflip="' + idx + '">Flip back ✦</button>' +
               '</div>' +
             '</div>' +
           '</div>' +
@@ -958,6 +963,16 @@
         grid.querySelectorAll("[data-cal]").forEach(function (btn) {
           btn.addEventListener("click", function () { downloadICS(CARDS[Number(btn.getAttribute("data-cal"))]); });
         });
+      }
+
+      function googleCalUrl(c) {
+        var params = [
+          "action=TEMPLATE",
+          "text=" + encodeURIComponent("Tucson Drug Club - Dr. " + c.name + ": " + c.title),
+          "dates=" + c.utcStart + "/" + c.utcEnd,
+          "details=" + encodeURIComponent(c.why + "\n\nSpeaker: Dr. " + c.name + ", " + c.fullRole + ".\nDetails: https://tucsondrugclub.com/")
+        ];
+        return "https://calendar.google.com/calendar/render?" + params.join("&");
       }
 
       function downloadICS(c) {
