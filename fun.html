@@ -490,7 +490,7 @@
             <a class="btn btn-ghost" href="#collection">Browse the collection</a>
           </div>
           <div class="hero-stats" aria-label="Collection at a glance">
-            <div><b>12</b><span>Cards in set</span></div>
+            <div><b>20</b><span>Cards in set</span></div>
             <div><b>4</b><span>Upcoming talks</span></div>
             <div><b>1</b><span>Sheep model</span></div>
             <div><b>0</b><span>Drugs distributed</span></div>
@@ -523,20 +523,20 @@
       <div class="controls" id="collection">
         <h2>The collection ✦</h2>
         <p class="lede">
-          Four upcoming talks plus eight archive favorites, pulled straight from the real
+          Four upcoming talks plus sixteen previous talks - every talk on the serious page, pulled straight from the real
           <a href="https://tucsondrugclub.com/" target="_blank" rel="noopener">tucsondrugclub.com</a> lineup.
           Stats are playful ratings - rarity tracks topic spice and model-organism
           weirdness, never speaker worth. Everyone here is a first-ballot hall of famer.
         </p>
         <div class="control-row" role="group" aria-label="Filter cards">
-          <button class="chip" type="button" data-filter="all" aria-pressed="true">All 12</button>
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">All 20</button>
           <button class="chip" type="button" data-filter="upcoming" aria-pressed="false">Upcoming 2027</button>
           <button class="chip" type="button" data-filter="archive" aria-pressed="false">Archive</button>
           <button class="chip" type="button" data-filter="holo" aria-pressed="false">Holo &amp; Legendary ★</button>
           <input class="search" id="search" type="search" placeholder="Search speaker, target, topic…" aria-label="Search cards" />
         </div>
         <div class="progress-line">
-          <span id="flipCount">Flipped 0 of 12 cards</span>
+          <span id="flipCount">Flipped 0 of 20 cards</span>
           <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="flipFill"></div></div>
           <span id="nextTalk"></span>
         </div>
@@ -612,12 +612,20 @@
         spine: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5"><g fill="rgba(245,158,11,.18)"><rect x="76" y="10" width="48" height="15" rx="7"/><rect x="76" y="33" width="48" height="15" rx="7"/><rect x="76" y="56" width="48" height="15" rx="7"/><rect x="76" y="79" width="48" height="15" rx="7"/></g><path d="M100 25 V33 M100 48 V56 M100 71 V79 M100 94 V110" stroke-linecap="round"/><path d="M76 40 H48 M124 40 H152 M76 86 H48 M124 86 H152" stroke-linecap="round"/><g fill="#f59e0b" stroke="none"><circle cx="44" cy="40" r="4"/><circle cx="156" cy="40" r="4"/><circle cx="44" cy="86" r="4"/><circle cx="156" cy="86" r="4"/></g></svg>',
         wave: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5" stroke-linecap="round"><path d="M12 42 C36 14 58 70 82 42 C106 14 128 70 152 42 C166 26 180 30 190 42"/><path d="M12 78 C36 50 58 106 82 78 C106 50 128 106 152 78 C166 62 180 66 190 78" opacity=".65"/><g fill="#f59e0b" stroke="none"><circle cx="82" cy="42" r="5"/><circle cx="152" cy="78" r="5"/></g></svg>',
         endocrine: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5"><circle cx="52" cy="38" r="17"/><circle cx="104" cy="62" r="23" fill="rgba(245,158,11,.18)"/><circle cx="154" cy="36" r="14"/><circle cx="150" cy="88" r="11"/><path d="M67 47 L84 54 M122 48 L141 42 M118 80 L140 85" stroke-linecap="round"/><circle cx="104" cy="62" r="6" fill="#f59e0b" stroke="none"/></svg>',
-        mito: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5" stroke-linecap="round"><ellipse cx="100" cy="60" rx="66" ry="38" transform="rotate(-14 100 60)"/><path d="M52 74 C66 50 78 86 92 60 C106 34 118 78 132 52 C140 38 148 44 154 40"/><g fill="#f59e0b" stroke="none"><circle cx="70" cy="44" r="3.5"/><circle cx="124" cy="80" r="3.5"/><circle cx="146" cy="66" r="3.5"/></g></svg>'
+        mito: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5" stroke-linecap="round"><ellipse cx="100" cy="60" rx="66" ry="38" transform="rotate(-14 100 60)"/><path d="M52 74 C66 50 78 86 92 60 C106 34 118 78 132 52 C140 38 148 44 154 40"/><g fill="#f59e0b" stroke="none"><circle cx="70" cy="44" r="3.5"/><circle cx="124" cy="80" r="3.5"/><circle cx="146" cy="66" r="3.5"/></g></svg>',
+        glia: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5" stroke-linecap="round"><circle cx="100" cy="60" r="17" fill="rgba(245,158,11,.22)"/><path d="M88 48 L58 24 M112 48 L142 24 M84 62 L46 62 M116 62 L154 62 M90 74 L64 98 M110 74 L136 98 M100 43 V18"/><g fill="#f59e0b" stroke="none"><circle cx="54" cy="21" r="4"/><circle cx="146" cy="21" r="4"/><circle cx="42" cy="62" r="4"/><circle cx="158" cy="62" r="4"/><circle cx="60" cy="101" r="4"/><circle cx="140" cy="101" r="4"/><circle cx="100" cy="14" r="4"/></g></svg>',
+        vessel: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5" stroke-linecap="round"><path d="M20 88 C60 88 70 40 104 40 C134 40 140 70 180 66"/><path d="M20 102 C64 102 78 56 106 56 C132 56 142 84 180 82" opacity=".65"/><path d="M84 46 L74 20 M128 48 L140 24 M104 56 L104 88"/><g fill="#f59e0b" stroke="none"><circle cx="72" cy="16" r="4"/><circle cx="142" cy="20" r="4"/><circle cx="104" cy="94" r="4"/><circle cx="46" cy="80" r="4"/></g></svg>',
+        flask: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M88 14 H112 M94 14 V46 L66 96 C62 104 68 110 76 110 H124 C132 110 138 104 134 96 L106 46 V14"/><path d="M78 78 H122" opacity=".7"/><g fill="#f59e0b" stroke="none"><circle cx="92" cy="92" r="4"/><circle cx="108" cy="84" r="3"/><circle cx="100" cy="100" r="3"/><circle cx="146" cy="34" r="3.5"/><circle cx="54" cy="40" r="3.5"/></g></svg>',
+        dna: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5" stroke-linecap="round"><path d="M78 12 C122 34 78 58 122 80 C132 85 132 98 122 108 M122 12 C78 34 122 58 78 80 C68 85 68 98 78 108"/><path d="M88 22 H112 M84 46 H116 M84 74 H116 M88 98 H112" opacity=".7"/><g fill="#f59e0b" stroke="none"><circle cx="46" cy="30" r="3.5"/><circle cx="156" cy="42" r="3.5"/><circle cx="150" cy="92" r="3.5"/></g></svg>',
+        dose: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="52" y="42" width="96" height="38" rx="19" transform="rotate(-18 100 61)"/><path d="M100 30 L100 92" transform="rotate(-18 100 61)" opacity=".7"/><path d="M34 24 a30 30 0 0 1 20 -12 M166 96 a30 30 0 0 1 -20 12" opacity=".7"/><g fill="#f59e0b" stroke="none"><circle cx="80" cy="54" r="4"/><circle cx="122" cy="68" r="4"/></g></svg>',
+        arc: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5" stroke-linecap="round"><path d="M34 92 A72 72 0 0 1 166 92"/><path d="M56 92 A50 50 0 0 1 144 92" opacity=".65"/><path d="M100 92 V44 M64 66 L46 46 M136 66 L154 46"/><g fill="#f59e0b" stroke="none"><circle cx="100" cy="38" r="5"/><circle cx="42" cy="42" r="4"/><circle cx="158" cy="42" r="4"/><circle cx="100" cy="92" r="5"/></g></svg>',
+        tunnel: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5" stroke-linecap="round"><path d="M26 108 A80 80 0 0 1 174 108"/><path d="M50 108 A56 56 0 0 1 150 108" opacity=".75"/><path d="M74 108 A32 32 0 0 1 126 108" opacity=".55"/><circle cx="100" cy="92" r="10" fill="rgba(245,158,11,.35)"/><circle cx="100" cy="92" r="4" fill="#f59e0b" stroke="none"/><path d="M100 108 H100"/></svg>',
+        heart: '<svg viewBox="0 0 200 120" fill="none" stroke="#27555a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M100 104 C58 76 44 54 52 36 C59 20 82 18 100 36 C118 18 141 20 148 36 C156 54 142 76 100 104 Z"/><path d="M64 62 H86 L94 48 L104 74 L112 62 H136" opacity=".8"/><g fill="#f59e0b" stroke="none"><circle cx="34" cy="28" r="3.5"/><circle cx="168" cy="30" r="3.5"/></g></svg>'
       };
 
       var CARDS = [
         {
-          no: "TDC-009", upcoming: true, name: "Caroline Machado Kopruszinski", shortName: "Kopruszinski",
+          no: "TDC-017", upcoming: true, name: "Caroline Machado Kopruszinski", shortName: "Kopruszinski",
           role: "Research Asst. Professor · UA",
           fullRole: "Research Assistant Professor, Department of Medical Pharmacology, University of Arizona",
           title: "Identification of a Central CGRP Circuit for Trigeminal V1-Mediated Migraine-like Pain",
@@ -632,8 +640,9 @@
           why: "Pinpoints the central circuit where CGRP drives migraine-like pain - the kind of map that tells drug hunters exactly where to aim.",
           pollQ: "Blocking this central CGRP circuit will…", pollA: "Shut down migraine-like pain", pollB: "Only take the edge off"
         },
+        ,
         {
-          no: "TDC-010", upcoming: true, name: "Susan Ingram", shortName: "Ingram",
+          no: "TDC-018", upcoming: true, name: "Susan Ingram", shortName: "Ingram",
           role: "Professor · CU Anschutz",
           fullRole: "Professor of Anesthesiology, University of Colorado Anschutz",
           title: "Glucocorticoid control of endocannabinoid signaling in inflammation",
@@ -648,8 +657,9 @@
           why: "Shows how stress hormones steer the endocannabinoid system during inflammation - two famous systems, one control knob.",
           pollQ: "Glucocorticoids will turn endocannabinoid signaling…", pollA: "Up - more braking", pollB: "Down - less braking"
         },
+        ,
         {
-          no: "TDC-011", upcoming: true, name: "Alexandre Charlet", shortName: "Charlet",
+          no: "TDC-019", upcoming: true, name: "Alexandre Charlet", shortName: "Charlet",
           role: "Research Director · INCI, Strasbourg",
           fullRole: "Research Director, Peptidergic Control of Emotions Team, Institute of Cellular and Integrative Neurosciences",
           title: "Astrocytes, Oxytocin, and Pain Modulation in the Periaqueductal Grey",
@@ -664,8 +674,9 @@
           why: "Puts astrocytes - long cast as support staff - in charge of oxytocin-driven pain control in the brain’s descending brake pedal, the PAG.",
           pollQ: "Astrocyte oxytocin signaling in the PAG will prove…", pollA: "Necessary for pain relief", pollB: "Helpful but redundant"
         },
+        ,
         {
-          no: "TDC-012", upcoming: true, name: "Jordan McCall", shortName: "McCall",
+          no: "TDC-020", upcoming: true, name: "Jordan McCall", shortName: "McCall",
           role: "Assoc. Professor · WashU Medicine",
           fullRole: "Associate Professor, Department of Anesthesiology, Washington University School of Medicine",
           title: "A brainstem paradox and a route to circuit-selective pain pharmacology",
@@ -680,72 +691,27 @@
           why: "Uses a brainstem paradox to chart a path toward pain drugs that act on one circuit instead of carpet-bombing the whole system.",
           pollQ: "The paradox will resolve in favor of…", pollA: "Distinct cell populations", pollB: "Timing / state dependence"
         },
+        ,
         {
-          no: "TDC-005", upcoming: false, name: "Ashik Banstola", shortName: "Banstola",
-          role: "Postdoc · Otago University, NZ",
-          fullRole: "Post-doctoral Research Fellow, Otago University, New Zealand",
-          title: "Bridging the Translational Gap: Developing a Novel Sheep Model of Parkinson’s Disease",
-          date: "2026-08-17", time: "4:00 PM Arizona",
-          type: "Translation", target: "Model: Sheep (!)", hp: 170,
-          rarity: "legendary", rarityLabel: "★★ Legendary", motif: "sheep",
-          colors: ["#fff3c4", "#ffe08a", "#9fe8cf"],
-          ability: "Ewe-Nique Model", abilityText: "When the mouse brain is too small to answer the question, bring in the sheep.",
-          move: "Translational Leap", dmg: 110, moveText: "A brain big enough to test therapies the way a human brain would meet them.",
-          spice: 5, translation: 84, circuitry: 3,
-          weakness: "Fences ×2", resistance: "Mouse-only −30",
-          why: "Builds a sheep model of Parkinson’s to close the gap between rodent results and human trials.",
-          fieldNote: "Archive pull of the season. If you only keep one card in a binder sleeve, the sheep has earned it."
+          no: "TDC-016", upcoming: false, name: "Saurabh Yadav", shortName: "Yadav",
+          role: "Asst. Project Scientist · UCSD Neurobiology",
+          fullRole: "Assistant Project Scientist, Neurobiology, University of California San Diego (UCSD)",
+          title: "A Triple-Node Heart-Brain Neuroimmune Loop Underlying Myocardial Infarction",
+          date: "2026-11-23", time: "4:00 PM Arizona",
+          type: "Neuroimmune · Heart-Brain", target: "Loop: Heart-brain", hp: 160,
+          rarity: "holo", rarityLabel: "★ Holo Rare", motif: "heart",
+          colors: ["#ffedd5", "#ffcf9e", "#9fe8cf"],
+          ability: "Three-Node Loop", abilityText: "Heart, brain, and immune system in one circuit. Nobody gets to sit this one out.",
+          move: "Triple-Node Circuit", dmg: 100, moveText: "Trace the neuroimmune loop that links the heart and brain in myocardial infarction.",
+          spice: 5, translation: 82, circuitry: 4,
+          weakness: "Siloed organs ×2", resistance: "Heart-vs-brain −30",
+          why: "Uncovers a three-node heart-brain neuroimmune loop underlying myocardial infarction - cardiology and neuroscience in the same circuit.",
+          fieldNote: "The most recent archive pull. Organ systems were never separate; this card proves it.",
+          recording: "https://youtu.be/41bKsOjfqvw"
         },
+        ,
         {
-          no: "TDC-007", upcoming: false, name: "Laura Veronica Cuaya Retana", shortName: "Cuaya Retana",
-          role: "Postdoc · University of Vienna",
-          fullRole: "Postdoctoral Fellow, Comparative Canine Neuroimaging Unit, University of Vienna",
-          title: "Recognition of Language And Affect by Canines",
-          date: "2026-10-12", time: "4:00 PM Arizona",
-          type: "Cognition · Canine", target: "Model: Dog", hp: 130,
-          rarity: "holo", rarityLabel: "★ Holo Rare", motif: "dog",
-          colors: ["#d9f2ff", "#8fd8f2", "#ffd6a5"],
-          ability: "Good Listener", abilityText: "Knows the word, knows the tone, knows exactly which one you meant.",
-          move: "Tone + Word Combo", dmg: 70, moveText: "Separate what you said from how you said it - the dog brain already does.",
-          spice: 4, translation: 48, circuitry: 3,
-          weakness: "Squirrels ×2", resistance: "Baby talk −30",
-          why: "Tests how dogs’ brains process human words and emotional tone - language science with the best study participants alive.",
-          fieldNote: "Highest tail-wag rating in club history. No notes."
-        },
-        {
-          no: "TDC-004", upcoming: false, name: "Anita Koshy", shortName: "Koshy",
-          role: "Professor · Univ. of Arizona",
-          fullRole: "Associate Dean of Career Development, Professor of Neurology, Immunobiology & Medicine, College of Medicine, University of Arizona",
-          title: "Toxoplasma & The Brain",
-          date: "2026-07-27", time: "4:00 PM Arizona",
-          type: "Neuroimmune · Parasite", target: "Target: Toxoplasma", hp: 150,
-          rarity: "rare", rarityLabel: "◆ Rare", motif: "spiral",
-          colors: ["#e2f7d9", "#b5e7a8", "#fff3b0"],
-          ability: "Uninvited Guest", abilityText: "A parasite that moves into the brain and redecorates. Rent: your behavior.",
-          move: "Host Takeover", dmg: 90, moveText: "Trace how a single-celled tenant talks to neurons and immune cells alike.",
-          spice: 5, translation: 58, circuitry: 3,
-          weakness: "Cat litter ×2", resistance: "Complacency −30",
-          why: "Follows Toxoplasma inside the brain to see how infection, immunity, and neural function collide.",
-          fieldNote: "The talk most likely to make you side-eye your cat on the drive home."
-        },
-        {
-          no: "TDC-001", upcoming: false, name: "John Streicher", shortName: "Streicher",
-          role: "Professor of Pharmacology · UA",
-          fullRole: "Professor of Pharmacology, University of Arizona",
-          title: "Terpenes from Cannabis sativa Block Chronic Pain and Opioid Reward via the Adenosine A2a Receptor",
-          date: "2025-09-15", time: "4:00 PM Arizona",
-          type: "Pain · Cannabis", target: "Target: Adenosine A2a", hp: 150,
-          rarity: "holo", rarityLabel: "★ Holo Rare", motif: "leaf",
-          colors: ["#eaffd9", "#c4f0a8", "#d9f7ec"],
-          ability: "Not the Usual Suspects", abilityText: "Skip THC - the smell molecules do pharmacology too.",
-          move: "Terpene Block", dmg: 90, moveText: "Blunt chronic pain and opioid reward through one adenosine receptor.",
-          spice: 5, translation: 76, circuitry: 2,
-          weakness: "Schedule I paperwork ×2", resistance: "Entourage hype −30",
-          why: "Shows cannabis terpenes can fight pain and opioid reward via the adenosine A2a receptor - a cleaner target than the usual suspects.",
-          fieldNote: "Peak Drug Club: the name of the club, the plant, and a receptor walk into a seminar."
-        },
-        {
-          no: "TDC-008", upcoming: false, name: "Marina Martinez", shortName: "Martinez",
+          no: "TDC-015", upcoming: false, name: "Marina Martinez", shortName: "Martinez",
           role: "Assoc. Professor · Montréal",
           fullRole: "Associate Professor, Department of Neuroscience, Université de Montréal",
           title: "Restoring Walking After Spinal Cord Injury with Neurostimulation: Preclinical Evidence",
@@ -760,8 +726,26 @@
           why: "Preclinical evidence that neurostimulation can restore walking after spinal cord injury - bench work with a bedside in sight.",
           fieldNote: "The card you show people who ask what pharmacology-adjacent neuroscience is for."
         },
+        ,
         {
-          no: "TDC-006", upcoming: false, name: "Massieh Moayedi & Stephanie Bourke", shortName: "Moayedi & Bourke",
+          no: "TDC-014", upcoming: false, name: "Laura Veronica Cuaya Retana", shortName: "Cuaya Retana",
+          role: "Postdoc · University of Vienna",
+          fullRole: "Postdoctoral Fellow, Comparative Canine Neuroimaging Unit, University of Vienna",
+          title: "Recognition of Language And Affect by Canines",
+          date: "2026-10-12", time: "4:00 PM Arizona",
+          type: "Cognition · Canine", target: "Model: Dog", hp: 130,
+          rarity: "holo", rarityLabel: "★ Holo Rare", motif: "dog",
+          colors: ["#d9f2ff", "#8fd8f2", "#ffd6a5"],
+          ability: "Good Listener", abilityText: "Knows the word, knows the tone, knows exactly which one you meant.",
+          move: "Tone + Word Combo", dmg: 70, moveText: "Separate what you said from how you said it - the dog brain already does.",
+          spice: 4, translation: 48, circuitry: 3,
+          weakness: "Squirrels ×2", resistance: "Baby talk −30",
+          why: "Tests how dogs’ brains process human words and emotional tone - language science with the best study participants alive.",
+          fieldNote: "Highest tail-wag rating in club history. No notes."
+        },
+        ,
+        {
+          no: "TDC-013", upcoming: false, name: "Massieh Moayedi & Stephanie Bourke", shortName: "Moayedi & Bourke",
           role: "Assoc. Professor + Postdoc · U of Toronto",
           fullRole: "Dr. Massieh Moayedi, Associate Professor, and Dr. Stephanie Bourke, Postdoctoral Researcher, University of Toronto",
           title: "Stress, Pain, and the Endocannabinoid System: Evidence from Rodent and Human Studies",
@@ -776,8 +760,78 @@
           why: "Pairs rodent and human evidence on how stress, pain, and the endocannabinoid system push on each other.",
           fieldNote: "Tag-team rules: both speakers must be cited, or the card doesn’t count."
         },
+        ,
         {
-          no: "TDC-003", upcoming: false, name: "Heather Patisaul", shortName: "Patisaul",
+          no: "TDC-012", upcoming: false, name: "Ashik Banstola", shortName: "Banstola",
+          role: "Postdoc · Otago University, NZ",
+          fullRole: "Post-doctoral Research Fellow, Otago University, New Zealand",
+          title: "Bridging the Translational Gap: Developing a Novel Sheep Model of Parkinson’s Disease",
+          date: "2026-08-17", time: "4:00 PM Arizona",
+          type: "Translation", target: "Model: Sheep (!)", hp: 170,
+          rarity: "legendary", rarityLabel: "★★ Legendary", motif: "sheep",
+          colors: ["#fff3c4", "#ffe08a", "#9fe8cf"],
+          ability: "Ewe-Nique Model", abilityText: "When the mouse brain is too small to answer the question, bring in the sheep.",
+          move: "Translational Leap", dmg: 110, moveText: "A brain big enough to test therapies the way a human brain would meet them.",
+          spice: 5, translation: 84, circuitry: 3,
+          weakness: "Fences ×2", resistance: "Mouse-only −30",
+          why: "Builds a sheep model of Parkinson’s to close the gap between rodent results and human trials.",
+          fieldNote: "Archive pull of the season. If you only keep one card in a binder sleeve, the sheep has earned it."
+        },
+        ,
+        {
+          no: "TDC-011", upcoming: false, name: "Anita Koshy", shortName: "Koshy",
+          role: "Professor · Univ. of Arizona",
+          fullRole: "Associate Dean of Career Development, Professor of Neurology, Immunobiology & Medicine, College of Medicine, University of Arizona",
+          title: "Toxoplasma & The Brain",
+          date: "2026-07-27", time: "4:00 PM Arizona",
+          type: "Neuroimmune · Parasite", target: "Target: Toxoplasma", hp: 150,
+          rarity: "rare", rarityLabel: "◆ Rare", motif: "spiral",
+          colors: ["#e2f7d9", "#b5e7a8", "#fff3b0"],
+          ability: "Uninvited Guest", abilityText: "A parasite that moves into the brain and redecorates. Rent: your behavior.",
+          move: "Host Takeover", dmg: 90, moveText: "Trace how a single-celled tenant talks to neurons and immune cells alike.",
+          spice: 5, translation: 58, circuitry: 3,
+          weakness: "Cat litter ×2", resistance: "Complacency −30",
+          why: "Follows Toxoplasma inside the brain to see how infection, immunity, and neural function collide.",
+          fieldNote: "The talk most likely to make you side-eye your cat on the drive home."
+        },
+        ,
+        {
+          no: "TDC-010", upcoming: false, name: "Laurent Martin", shortName: "Martin",
+          role: "Asst. Professor, Anesthesiology · UA",
+          fullRole: "Assistant Professor, Anesthesiology, University of Arizona",
+          title: "The Green Light at the End of the Tunnel",
+          date: "2026-06-15", time: "4:00 PM Arizona",
+          type: "Anesthesiology · Mystery", target: "Target: The green light", hp: 140,
+          rarity: "holo", rarityLabel: "★ Holo Rare", motif: "tunnel",
+          colors: ["#eaffd9", "#9fe8cf", "#fff3c4"],
+          ability: "Title of the Season", abilityText: "A title that gives nothing away. You had to be there - or watch the recording.",
+          move: "Follow the Light", dmg: 80, moveText: "Chase the signal at the end of the tunnel, whatever system it turns out to be.",
+          spice: 4, translation: 60, circuitry: 3,
+          weakness: "Spoilers ×2", resistance: "Boring titles −30",
+          why: "A green-light title from an anesthesiology lab - the recording holds the reveal, and this card refuses to spoil it.",
+          fieldNote: "Most intriguing title in club history. The foil is for the mystery alone.",
+          recording: "https://youtu.be/EfpR4Nona50"
+        },
+        ,
+        {
+          no: "TDC-009", upcoming: false, name: "Rajae Talbi", shortName: "Talbi",
+          role: "Asst. Professor · University of Montreal",
+          fullRole: "Assistant Professor, University of Montreal",
+          title: "A Melanocortin-Responsive Circuit in the Arcuate Nucleus; Implications for Energy Expenditure",
+          date: "2026-05-18", time: "4:00 PM Arizona",
+          type: "Metabolism · Circuit", target: "Target: Melanocortin circuit", hp: 150,
+          rarity: "rare", rarityLabel: "◆ Rare", motif: "arc",
+          colors: ["#e0e7ff", "#a5b4fc", "#9fe8cf"],
+          ability: "Energy Accountant", abilityText: "Every calorie in, every calorie out - the arcuate nucleus keeps the ledger.",
+          move: "Arcuate Signal", dmg: 80, moveText: "Follow the melanocortin-responsive circuit that helps set energy expenditure.",
+          spice: 3, translation: 66, circuitry: 5,
+          weakness: "Energy surplus ×2", resistance: "Willpower-only advice −30",
+          why: "Maps a melanocortin-responsive circuit in the arcuate nucleus and what it means for how the body spends energy.",
+          fieldNote: "Hypothalamus circuitry at its finest - small nucleus, whole-body consequences."
+        },
+        ,
+        {
+          no: "TDC-008", upcoming: false, name: "Heather Patisaul", shortName: "Patisaul",
           role: "Scientific Director · NIEHS",
           fullRole: "Scientific Director, Division of Translational Toxicology / Mechanistic Toxicology Branch, NIEHS",
           title: "Neuroendocrine Disruption",
@@ -790,10 +844,29 @@
           spice: 4, translation: 74, circuitry: 2,
           weakness: "Plasticizers ×2", resistance: "Dose denial −30",
           why: "Maps how endocrine-disrupting chemicals interfere with hormone signaling in the developing and adult brain.",
-          fieldNote: "Pairs dangerously well with the phthalates card in the full archive. Collect both, question your water bottle."
+          fieldNote: "Pairs dangerously well with Craig’s phthalates card (TDC-004). Collect both, question your water bottle."
         },
+        ,
         {
-          no: "TDC-002", upcoming: false, name: "Vanessa Olzon Zambelli", shortName: "Zambelli",
+          no: "TDC-007", upcoming: false, name: "Ingrid Peterson", shortName: "Peterson",
+          role: "Postdoc Researcher II · UA Pharmacology",
+          fullRole: "Postdoctoral Researcher II, Department of Pharmacology, University of Arizona",
+          title: "Formoterol Effects on Multiple Models of Pain",
+          date: "2026-04-13", time: "4:00 PM Arizona",
+          type: "Pain · Drug Repurposing", target: "Target: Formoterol", hp: 140,
+          rarity: "rare", rarityLabel: "◆ Rare", motif: "dose",
+          colors: ["#d9f7ec", "#7fe0c3", "#e6e2ff"],
+          ability: "Model Gauntlet", abilityText: "One drug, multiple pain models. It has to win more than once to count.",
+          move: "Formoterol Test", dmg: 80, moveText: "Put an asthma drug through its paces across model after model of pain.",
+          spice: 3, translation: 68, circuitry: 2,
+          weakness: "Single-model results ×2", resistance: "Cherry-picking −30",
+          why: "Tests formoterol across multiple pain models, checking whether the effect holds up beyond any single setup.",
+          fieldNote: "Peterson’s second card in the set - a different talk, a different target. Collect both.",
+          recording: "https://youtu.be/M47-1BcnQUI"
+        },
+        ,
+        {
+          no: "TDC-006", upcoming: false, name: "Vanessa Olzon Zambelli", shortName: "Zambelli",
           role: "Senior Scientist · Butantan Institute",
           fullRole: "Senior Scientist at the Butantan Institute",
           title: "Targeting Mitochondria for Pain Control",
@@ -807,6 +880,94 @@
           weakness: "Free radicals ×2", resistance: "Textbook jokes −30",
           why: "Targets mitochondria - the cell’s energy organelle - as a lever for controlling pain at its metabolic source.",
           fieldNote: "Every cohort has one mitochondria card. This one actually earns the slot."
+        },
+        ,
+        {
+          no: "TDC-005", upcoming: false, name: "Laurence Hurley", shortName: "Hurley",
+          role: "Professor Emeritus · UA",
+          fullRole: "Professor Emeritus, University of Arizona (PhD, DSc, FNCI)",
+          title: "A Bench-to-Bedside Journey to Selectively Target Gene Expression in Cancer Cells with Small Molecules",
+          date: "2026-01-12", time: "4:00 PM Arizona",
+          type: "Cancer · Gene Expression", target: "Target: Gene expression", hp: 170,
+          rarity: "holo", rarityLabel: "★ Holo Rare", motif: "dna",
+          colors: ["#fff3c4", "#ffd166", "#9fe8cf"],
+          ability: "Bench-to-Bedside", abilityText: "A whole career arc in one talk, from molecule design to the clinic door.",
+          move: "Selective Switch", dmg: 100, moveText: "Use small molecules to turn gene expression in cancer cells on your terms, not theirs.",
+          spice: 5, translation: 85, circuitry: 3,
+          weakness: "Off-target effects ×2", resistance: "Hype −30",
+          why: "Shows how small molecules can selectively target gene expression in cancer cells - precision pharmacology at the DNA level.",
+          fieldNote: "The veteran of the set. Emeritus status, legendary bench-to-bedside range.",
+          recording: "https://youtu.be/PxEf1_2irLI"
+        },
+        ,
+        {
+          no: "TDC-004", upcoming: false, name: "Zelieann Craig", shortName: "Craig",
+          role: "Assoc. Professor · Animal & Biomed. Sciences",
+          fullRole: "Associate Professor, Animal & Comparative Biomedical Sciences",
+          title: "Phthalates & Endocrine Disruption",
+          date: "2025-12-15", time: "4:00 PM Arizona",
+          type: "Toxicology · Endocrine", target: "Target: Phthalates", hp: 140,
+          rarity: "rare", rarityLabel: "◆ Rare", motif: "flask",
+          colors: ["#e6e2ff", "#c4b5fd", "#d9f7ec"],
+          ability: "Everyday Exposure", abilityText: "Plasticizers are everywhere. The question is what they are doing to hormone signals.",
+          move: "Plasticizer Probe", dmg: 80, moveText: "Trace phthalates from everyday products into the endocrine system.",
+          spice: 4, translation: 78, circuitry: 2,
+          weakness: "Plastic packaging ×2", resistance: "Dose denial −30",
+          why: "Examines how phthalates - the chemicals that make plastic flexible - disrupt endocrine signaling.",
+          fieldNote: "Pairs with Patisaul’s neuroendocrine card (TDC-008). Collect both, question your water bottle.",
+          recording: "https://youtu.be/QMLEl73dJwI"
+        },
+        ,
+        {
+          no: "TDC-003", upcoming: false, name: "Paolo Pires", shortName: "Pires",
+          role: "Assoc. Professor of Physiology",
+          fullRole: "Associate Professor of Physiology",
+          title: "Potassium Channels and Microvasculature Function in Alzheimer’s Disease",
+          date: "2025-10-27", time: "4:00 PM Arizona",
+          type: "Neurovascular · Alzheimer’s", target: "Target: Potassium channels", hp: 150,
+          rarity: "holo", rarityLabel: "★ Holo Rare", motif: "vessel",
+          colors: ["#dbeafe", "#a8d8ff", "#e6e2ff"],
+          ability: "Small Vessels, Big Job", abilityText: "The brain’s tiniest blood vessels still need their channels in working order.",
+          move: "Channel Check", dmg: 80, moveText: "Test how potassium channels keep the microvasculature doing its job in Alzheimer’s disease.",
+          spice: 4, translation: 70, circuitry: 3,
+          weakness: "Leaky barriers ×2", resistance: "Single-cause stories −30",
+          why: "Connects potassium channels in the brain’s microvasculature to Alzheimer’s disease - a vascular angle on a neuronal problem.",
+          fieldNote: "The card that makes you look at brain blood flow completely differently.",
+          recording: "https://youtu.be/HZ10XGKUKLw"
+        },
+        ,
+        {
+          no: "TDC-002", upcoming: false, name: "John Streicher", shortName: "Streicher",
+          role: "Professor of Pharmacology · UA",
+          fullRole: "Professor of Pharmacology, University of Arizona",
+          title: "Terpenes from Cannabis sativa Block Chronic Pain and Opioid Reward via the Adenosine A2a Receptor",
+          date: "2025-09-15", time: "4:00 PM Arizona",
+          type: "Pain · Cannabis", target: "Target: Adenosine A2a", hp: 150,
+          rarity: "holo", rarityLabel: "★ Holo Rare", motif: "leaf",
+          colors: ["#eaffd9", "#c4f0a8", "#d9f7ec"],
+          ability: "Not the Usual Suspects", abilityText: "Skip THC - the smell molecules do pharmacology too.",
+          move: "Terpene Block", dmg: 90, moveText: "Blunt chronic pain and opioid reward through one adenosine receptor.",
+          spice: 5, translation: 76, circuitry: 2,
+          weakness: "Schedule I paperwork ×2", resistance: "Entourage hype −30",
+          why: "Shows cannabis terpenes can fight pain and opioid reward via the adenosine A2a receptor - a cleaner target than the usual suspects.",
+          fieldNote: "Peak Drug Club: the name of the club, the plant, and a receptor walk into a seminar."
+        },
+        ,
+        {
+          no: "TDC-001", upcoming: false, name: "Ingrid Peterson", shortName: "Peterson",
+          role: "Postdoc Researcher · UA",
+          fullRole: "Post-doctorate Researcher, University of Arizona Department of Medical Pharmacology",
+          title: "Current Investigative Strategies in Astrocyte Neuropharmacology",
+          date: "2025-08-18", time: "4:00 PM Arizona · Virtual (Zoom)",
+          type: "Neuropharmacology · Glia", target: "Target: Astrocytes", hp: 140,
+          rarity: "rare", rarityLabel: "◆ Rare", motif: "glia",
+          colors: ["#e0f7ff", "#a8e6ff", "#d9f7ec"],
+          ability: "Opening Act", abilityText: "The talk that started the set. Every collection needs a card number one.",
+          move: "Astrocyte Toolkit", dmg: 70, moveText: "Survey the strategies for asking what astrocytes actually do to drug signaling.",
+          spice: 3, translation: 60, circuitry: 4,
+          weakness: "Neuron-only thinking ×2", resistance: "Support-cell slander −30",
+          why: "Lays out how to investigate astrocytes as drug targets in their own right, not just the neurons’ support crew.",
+          fieldNote: "Card TDC-001, streamed on Zoom. Peterson returns later in the set - collect both of her cards."
         }
       ];
 
@@ -847,6 +1008,10 @@
             '<button type="button" class="back-btn" data-cal="' + idx + '" ' +
               'aria-label="Download calendar file (.ics) for ' + esc(c.shortName) + ' talk">Download .ics</button>'
           : "";
+        var recBtn = c.recording
+          ? '<a class="back-btn wide" href="' + esc(c.recording) + '" target="_blank" rel="noopener" ' +
+              'aria-label="Watch recording of ' + esc(c.shortName) + ' talk on YouTube">Watch recording</a>'
+          : "";
         return '' +
         '<article class="tcard rarity-' + c.rarity + (flipped[idx] ? " flipped" : "") + '" data-idx="' + idx + '" ' +
           'style="--c1:' + c.colors[0] + ';--c2:' + c.colors[1] + ';--c3:' + c.colors[2] + '">' +
@@ -876,7 +1041,7 @@
               '<div class="back-speaker"><b>Dr. ' + esc(c.name) + '</b><span>' + esc(c.fullRole) + '</span></div>' +
               '<div class="why"><label>Why it matters, in one sentence</label>' + esc(c.why) + '</div>' +
               pollOrNote +
-              '<div class="back-actions">' + calBtn +
+              '<div class="back-actions">' + calBtn + recBtn +
                 '<button type="button" class="back-btn' + (c.upcoming ? "" : " wide") + '" data-unflip="' + idx + '">Flip back ✦</button>' +
               '</div>' +
             '</div>' +
