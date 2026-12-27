@@ -1,17 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tucson Drug Club</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f7f8fa;
+      margin: 0;
+      padding: 0;
+      color: #222;
+    }
+    header {
+      background: url('https://images.unsplash.com/photo-1515165562835-cf7741a51260?auto=format&fit=crop&w=1500&q=80') center center/cover no-repeat;
+      color: #fff;
+      padding: 2rem 1rem;
+      text-align: center;
+      position: relative;
+      min-height: 250px;
+      box-sizing: border-box;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(20, 65, 110, 0.55);
+      z-index: 0;
+    }
+    header > * {
+      position: relative;
+      z-index: 1;
+    }
+    h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    }
+    .container {
+      max-width: 700px;
+      margin: 2rem auto;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(20,65,110,0.08);
+      padding: 2rem;
+    }
+    h2 {
+      color: #14416e;
+      margin-top: 0;
+    }
+    ul.talk-list {
+      list-style: none;
+      padding: 0;
+    }
+    ul.talk-list li {
+      background: #e2eaf3;
+      margin-bottom: 1rem;
+      padding: 1rem;
+      border-radius: 6px;
+      box-shadow: 0 1px 4px rgba(20,65,110,0.04);
+    }
+    .talk-title {
+      font-weight: bold;
+      font-size: 1.1rem;
+    }
+    .talk-details {
+      margin-top: 0.4rem;
+      font-size: 0.97rem;
+      color: #555;
+    }
+    .talk-zoom {
+      font-size: 0.97rem;
+      color: #14416e;
+      margin-top: 0.4rem;
+      word-break: break-all;
+    }
+    .poll-section {
+      background: #ffefe2;
+      padding: 1.5rem;
+      border-radius: 8px;
+      margin-bottom: 2.5rem;
+      box-shadow: 0 1px 4px rgba(252,180,86,0.15);
+    }
+    .poll-section h2 {
+      color: #c4751a;
+      margin-top: 0;
+    }
+    .poll-options {
+      list-style: none;
+      padding: 0;
+      margin: 1rem 0;
+    }
+    .poll-options li {
+      padding: 0.7rem 1rem;
+      margin-bottom: 0.8rem;
+      background: #ffe3b3;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+      border: 1px solid #f8c97a;
+      transition: background 0.2s;
+    }
+    .poll-options li:hover {
+      background: #ffd689;
+    }
+    .poll-note {
+      font-size: 0.97rem;
+      color: #a35d00;
+      margin-top: 1rem;
+    }
+    .section {
+      margin-bottom: 2.5rem;
+    }
+    .contact-section {
+      background: #e2f7e7;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 1px 4px rgba(20,110,65,0.08);
+      margin-bottom: 2.5rem;
+    }
+    .contact-section h2 {
+      color: #188c3c;
+      margin-top: 0;
+    }
+    .contact-email {
+      font-size: 1.05rem;
+      color: #276fad;
+      word-break: break-all;
+    }
+    .about-section {
+      background: #f0e5ff;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 1px 4px rgba(120,85,180,0.08);
+      margin-bottom: 2.5rem;
+    }
+    .about-section h2 {
+      color: #5c3d8a;
+      margin-top: 0;
+    }
+    .organizers {
+      font-size: 1.05rem;
+      color: #333;
+      margin-bottom: 1rem;
+    }
+    .social-links {
+      display: flex;
+      gap: 1rem;
+      margin-top: 1rem;
+      flex-wrap: wrap;
+    }
+    .social-links a {
+      display: inline-block;
+      padding: 0.7rem 1rem;
+      background: #7755b4;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 0.95rem;
+      transition: background 0.2s;
+    }
+    .social-links a:hover {
+      background: #5c3d8a;
+    }
+    footer {
+      text-align: center;
+      margin: 2rem 0 1rem 0;
+      color: #888;
+      font-size: 0.98rem;
+    }
+    .upcoming-section {
+      margin-bottom: 2.5rem;
+    }
+  </style>
+  <script>
+    // Simple poll interaction (client side only, no backend)
+    function vote(option) {
+      alert("Thanks for voting for: " + option + "!\n(Results are not tracked, but your enthusiasm is appreciated.)");
+    }
+  </script>
+</head>
+<body>
+<nav style="text-align:center;padding:0.75rem 1rem;background:#fff;border-bottom:1px solid #dde3ea;font-family:'Segoe UI',Arial,sans-serif;"><strong>Serious Page</strong> &nbsp;|&nbsp; <a href="fun.html" style="color:#d6336c;font-weight:bold;">Fun Version ✨</a></nav>
 
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200127-BUR 1798347385 3833868069</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
+  <header>
+    <h1>Tucson Drug Club</h1>
+    <p>We talk about brain cells. And drugs.</p>
+  </header>
+  <div class="container">
+    <div class="section upcoming-section" id="upcoming-talks">
+      <h2>Upcoming Talks</h2>
+      <ul class="talk-list">
+        <li>
+          <span class="talk-title">Identification of a Central CGRP Circuit for Trigeminal V1-Mediated Migraine-like Pain</span>
+          <div class="talk-details">
+            Speaker: Dr. Caroline Machado Kopruszinski<br>
+            Academic Position: Research Assistant Professor, Department of Medical Pharmacology, University of Arizona<br>
+            Date and Time: January 18, 2027, 4:00 PM (Arizona Time)
+          </div>
+          <div class="talk-zoom">
+            Zoom Link: <a href="https://arizona.zoom.us/j/88354257050" target="_blank" rel="noopener">https://arizona.zoom.us/j/88354257050</a>
+          </div>
+        </li>
+        <li>
+          <span class="talk-title">Glucocorticoid control of endocannabinoid signaling in inflammation</span>
+          <div class="talk-details">
+            Speaker: Dr. Susan Ingram<br>
+            Academic Position: Professor of Anesthesiology, University of Colorado Anschutz<br>
+            Date and Time: February 8, 2027, 4:00 PM (Arizona Time)
+          </div>
+          <div class="talk-zoom">
+            Zoom Link: <a href="https://arizona.zoom.us/j/85703373478" target="_blank" rel="noopener">https://arizona.zoom.us/j/85703373478</a>
+          </div>
+        </li>
+        <li>
+          <span class="talk-title">Astrocytes, Oxytocin, and Pain Modulation in the Periaqueductal Grey</span>
+          <div class="talk-details">
+            Speaker: Dr. Alexandre Charlet<br>
+            Academic Position: Research Director, Peptidergic Control of Emotions Team, Institute of Cellular and Integrative Neurosciences<br>
+            Date and Time: April 12, 2027, 8:00 AM (Arizona Time)
+          </div>
+          <div class="talk-zoom">
+            Zoom Link: <a href="https://arizona.zoom.us/j/83452425016" target="_blank" rel="noopener">https://arizona.zoom.us/j/83452425016</a>
+          </div>
+        </li>
+        <li>
+          <span class="talk-title">A brainstem paradox and a route to circuit-selective pain pharmacology</span>
+          <div class="talk-details">
+            Speaker: Dr. Jordan McCall<br>
+            Academic Position: Associate Professor, Department of Anesthesiology, Washington University School of Medicine<br>
+            Date and Time: April 26, 2027, 4:00 PM (Arizona Time)
+          </div>
+          <div class="talk-zoom">
+            Zoom Link: <a href="https://arizona.zoom.us/j/88650411028" target="_blank" rel="noopener">https://arizona.zoom.us/j/88650411028</a>
+          </div>
+        </li>
+      </ul>
+      <p>Check back for updates and new talks!</p>
+    </div>
+    <div class="section">
+      <h2>Previous Talks</h2>
+      <ul class="talk-list">  
+        <li>
+          <span class="talk-title">A Triple-Node Heart-Brain Neuroimmune Loop Underlying Myocardial Infarction</span>
+          <div class="talk-details">
+            Speaker: Dr. Saurabh Yadav<br>
+            Academic Position: Assistant Project Scientist, Neurobiology, University of California San Diego (UCSD)<br>
+            Date and Time: November 23, 2026, 4:00 PM (Arizona Time)
+          </div>
+          <div class="talk-zoom">
+            Recording: <a href="https://youtu.be/41bKsOjfqvw" target="_blank" rel="noopener">https://youtu.be/41bKsOjfqvw</a>
+          </div>
+        </li>
+        <li>
+          <span class="talk-title">Restoring Walking After Spinal Cord Injury with Neurostimulation: Preclinical Evidence</span>
+          <div class="talk-details">
+            Speaker: Dr. Marina Martinez<br>
+            Academic Position: Associate Professor, Department of Neuroscience, Université de Montréal<br>
+            Date and Time: October 26, 2026, 12:00 PM (Arizona Time)        
+          </div>
+          <div class="talk-zoom">
+            Recording: <a href="https://youtu.be/YmnF9p5N9m0" target="_blank" rel="noopener">https://youtu.be/YmnF9p5N9m0</a>
+          </div>
+        </li>
+        <li>
+          <span class="talk-title">Recognition of Language And Affect by Canines</span>
+          <div class="talk-details">
+            Speaker: Dr. Laura Veronica Cuaya Retana<br>
+            Academic Position: Postdoctoral Fellow, Comparative Canine Neuroimaging Unit, University of Vienna<br>
+            Date and Time: October 12, 2026, 4:00 PM (Arizona Time)
+          </div>
+          <div class="talk-zoom">
+            Recording: <a href="https://youtu.be/yJ2MfXXuFRo" target="_blank" rel="noopener">https://youtu.be/yJ2MfXXuFRo</a>
+          </div>
+        </li>
+        <li>
+          <span class="talk-title">Stress, Pain, and the Endocannabinoid System: Evidence from Rodent and Human Studies</span>
+          <div class="talk-details">
+            Speakers: Dr. Massieh Moayedi and Dr. Stephanie Bourke<br>
+            Academic Positions: Dr. Massieh Moayedi is an Associate Professor and Dr. Stephanie Bourke is a Postdoctoral Researcher, University of Toronto<br>
+            Date and Time: September 28, 2026, 4:00 PM (Arizona Time)
+          </div>
+          <div class="talk-zoom">
+            Recording: <a href="https://youtu.be/YIzmP4LQPkA" target="_blank" rel="noopener">https://youtu.be/YIzmP4LQPkA</a>
+          </div>
+        </li>
+        <li>
+          <span class="talk-title">Bridging the Translational Gap: Developing a Novel Sheep Model of Parkinson's Disease</span>
+          <div class="talk-details">
+            Speaker: Dr. Ashik Banstola<br>
+            Academic Position: Post-doctoral Research Fellow, Otago University, New Zealand<br>
+            Date and Time: August 17, 2026, 4:00 PM (Arizona Time)
+          <div class="talk-zoom">
+            Recording: <a href="https://youtu.be/CKY5EWKEuVM" target="_blank" rel="noopener">https://youtu.be/CKY5EWKEuVM</a>
+          </div>
+        </li>
+        <li>
+          <span class="talk-title">Toxoplasma & The Brain</span>
+          <div class="talk-details">
+            Speaker: Dr. Anita Koshy<br>
+            Academic Position: Associate Dean of Career Development, Professor of Neurology, Immunobiology, & Medicine, College of Medicine, University of Arizona<br>
+            Date and Time: July 27, 2026, 4:00 PM (Arizona Time)
+          <div class="talk-zoom">
+            Recording: <a href="https://youtu.be/HfMm-lH3RSY" target="_blank" rel="noopener">https://youtu.be/HfMm-lH3RSY</a>
+          </div>
+        </li>
+        <li>
+          <span class="talk-title">The Green Light at the End of the Tunnel</span>
+          <div class="talk-details">
+            Speaker: Dr. Laurent Martin<br>
+            Academic Position: Assistant Professor, Anesthesiology, University of Arizona<br>
+            Date and Time: June 15, 2026, 4:00 PM (Arizona Time)
+          </div>
+          <div class="talk-zoom">
+            Recording: <a href="https://youtu.be/EfpR4Nona50" target="_blank" rel="noopener">https://youtu.be/EfpR4Nona50</a>
+          </div>
+        </li>
+        <li>
+          <span class="talk-title">A Melanocortin-Responsive Circuit in the Arcuate Nucleus; Implications for Energy Expenditure</span>
+          <div class="talk-details">
+            Speaker: Dr. Rajae Talbi<br>
+            Academic Position: Assistant Professor, University of Montreal<br>
+            Date and Time: May 18, 2026, 4:00 PM (Arizona Time)
+          </div>
+        </li>
+        <li>
+          <span class="talk-title">Formoterol Effects on Multiple Models of Pain</span>
+          <div class="talk-details">
+            Speaker: Dr. Ingrid Peterson<br>
+            Academic Position: Postdoctoral Researcher II, Department of Pharmacology, University of Arizona<br>
+            Date and Time: April 13, 2026, 4:00 PM (Arizona Time)
+          </div>
+          <div class="talk-zoom">
+            Recording: <a href="https://youtu.be/M47-1BcnQUI" target="_blank" rel="noopener">https://youtu.be/M47-1BcnQUI</a>
+          </div>
+        </li>
+        <li>
+          <span class="talk-title">Neuroendocrine Disruption</span>
+          <div class="talk-details">
+            Speaker: Dr. Heather Patisaul<br>
+            Academic Position: Scientific Director, Division of Translational Toxicology/ Mechanistic Toxicology Branch, NIEHS<br>
+            Date and Time: April 20, 2026, 4:00 PM (Arizona Time)
+          </div>
+          <div class="talk-zoom">
+            Recording: <a href="https://youtu.be/fJivsf8swus" target="_blank" rel="noopener">https://youtu.be/fJivsf8swus</a>
+          </div>
+        </li>
+        <li>
+          <span class="talk-title">Targeting Mitochondria for Pain Control</span>
+          <div class="talk-details">
+            Speaker: Dr. Vanessa Olzon Zambelli<br>
+            Academic Position: Senior Scientist at the Butantan Institute <br>
+            Date and Time: February 9, 2026, 4:00 PM (Arizona Time)
+          </div>
+          <div class="talk-zoom">
+            Recording: <a href="https://youtu.be/liltdmZjkb8" target="_blank" rel="noopener">https://youtu.be/liltdmZjkb8</a>
+          </div>
+        </li>
+        <li>
+          <span class="talk-title">A Bench-to-Bedside Journey to Selectively Target Gene Expression in Cancer Cells with Small Molecules</span>
+          <div class="talk-details">
+            Speaker: Dr. Laurence Hurley, PhD, DSc, FNCI<br>
+            Academic Position: Professor Emeritus, University of Arizona<br>
+            Date and Time: January 12, 2026, 4:00 PM (Arizona Time)
+          </div>
+          <div class="talk-zoom">
+            Recording: <a href="https://youtu.be/PxEf1_2irLI" target="_blank" rel="noopener">https://youtu.be/PxEf1_2irLI</a>
+          </div>
+        </li>
+        <li>
+          <span class="talk-title">Pthalates & Endocrine Disruption</span>
+          <div class="talk-details">
+            Speaker: Dr. Zelieann Craig<br>
+            Academic Position: Associate Professor, Animal & Comparative Biomedical Sciences<br>
+            Date and Time: December 15, 2025, 4:00 PM (Arizona Time)
+          </div>
+          <div class="talk-zoom">
+            Recording: <a href="https://youtu.be/QMLEl73dJwI" target="_blank" rel="noopener">https://youtu.be/QMLEl73dJwI</a>
+          </div>
+        </li>
+        <li>
+          <span class="talk-title">Potassium Channels and Microvasculature Function in Alzheimer's Disease</span>
+          <div class="talk-details">
+            Speaker: Dr. Paolo Pires<br>
+            Academic Position: Associate Professor of Physiology<br>
+            Date and Time: October 27, 2025, 4:00 PM (Arizona Time)
+          </div>
+          <div class="talk-zoom">
+            Recording: <a href="https://youtu.be/HZ10XGKUKLw" target="_blank" rel="noopener">https://youtu.be/HZ10XGKUKLw</a>
+          </div>
+        </li>
+        <li>
+          <span class="talk-title">Terpenes from Cannabis sativa Block Chronic Pain and Opioid Reward via the Adenosine A2a Receptor</span>
+          <div class="talk-details">
+            Speaker: Dr. John Streicher<br>
+            Academic Position: Professor of Pharmacology<br>
+            Date and Time: September 15, 2025, 4:00 PM (Arizona Time)
+          </div>
+          <div class="talk-zoom">
+            Recording: <a href="https://youtu.be/VWVMBi7HOV4" target="_blank" rel="noopener">https://youtu.be/VWVMBi7HOV4</a>
+          </div>
+        </li>
+        <li>
+          <span class="talk-title">Current Investigative Strategies in Astrocyte Neuropharmacology</span>
+          <div class="talk-details">
+            Speaker: Dr. Ingrid Peterson<br>
+            Academic Position: Post-doctorate Researcher, University of Arizona Department of Medical Pharmacology<br>
+            Date and Time: August 18, 2025, 4:00 PM (Arizona Time)
+          </div>
+          <div class="talk-zoom">
+            Location: Virtual (Zoom)
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div class="poll-section">
+      <h2>Vote for Our Next Talk Topic!</h2>
+      <ul class="poll-options">
+        <li onclick="vote('Microdosing: Why Take a Little When You Can Take a Lot?')">Microdosing: Why Take a Little When You Can Take a Lot?</li>
+        <li onclick="vote('The Science of Napping: Is It Better With Edibles?')">The Science of Napping: Is It Better With Edibles?</li>
+        <li onclick="vote('Pharmacology of Munchies: A Practical Exploration')">Pharmacology of Munchies: A Practical Exploration</li>
+        <li onclick="vote('Neural Circuitry and Psychoactive Substances: Mechanisms and Implications')">Neural Circuitry and Psychoactive Substances: Mechanisms and Implications</li>
+      </ul>
+      <div class="poll-note">
+        <strong>Note:</strong> This poll is just for fun! Actual topics may be slightly more scientific (but not much).
+      </div>
+    </div>
+    <div class="contact-section">
+      <h2>Contact Us</h2>
+      <p>Want to know more, get involved, or just say hi? Drop us an email:</p>
+      <div class="contact-email">
+        <a href="mailto:tucsondrugclub@gmail.com">tucsondrugclub@gmail.com</a>
+      </div>
+      <p style="margin-top:0.75rem;">Watch our recordings and playlists on YouTube:</p>
+      <div class="contact-email">
+        <a href="https://www.youtube.com/playlist?list=PLgaPZmTzaEiPUy1AZyZPqMagEflTSF4vM" target="_blank" rel="noopener">Tucson Drug Club YouTube Playlist</a>
+      </div>
+    </div>
+    <div class="about-section">
+      <h2>About Us</h2>
+      <div class="organizers">
+        <strong>Organizers:</strong><br>
+        Sophia von Hippel & Melissa Garza
+      </div>
+      <p>The Tucson Drug Club is an academic community dedicated to fostering meaningful discussions about neuropharmacology and the intersections of drugs and brain science.</p>
+      <div class="social-links">
+        <!-- Add your social media links here -->
+        <!-- Example formats: -->
+        <!-- <a href="https://twitter.com/..." target="_blank" rel="noopener">Twitter</a> -->
+        <!-- <a href="https://www.instagram.com/..." target="_blank" rel="noopener">Instagram</a> -->
+        <a href="https://www.linkedin.com/in/sophia-von-hippel-586054211" target="_blank" rel="noopener">Sophia's LinkedIn</a>
+      </div>
+    </div>
+  </div>
+  <footer>
+    &copy; 2025 Tucson Drug Club | Academic Community
+  </footer>
+</body>
 </html>
